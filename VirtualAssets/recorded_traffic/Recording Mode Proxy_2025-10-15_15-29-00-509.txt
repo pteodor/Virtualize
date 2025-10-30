@@ -1,0 +1,122 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:56944
+Timestamp: 1760534951231
+
+GET /local/accounts/12789 HTTP/1.1
+host: localhost:38000
+user-agent: curl/8.13.0
+accept: application/json
+
+
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:56944
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760534951236
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 13:29:11 GMT
+Content-Type: application/json
+Content-Length: 66
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00}
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:56948
+Timestamp: 1760534963292
+
+GET /local/accounts/12900 HTTP/1.1
+host: localhost:38000
+user-agent: curl/8.13.0
+accept: application/json
+
+
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:56948
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760534963296
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 13:29:23 GMT
+Content-Type: application/json
+Content-Length: 64
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00}
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:56949
+Timestamp: 1760534968003
+
+GET /local/accounts/12789/transactions HTTP/1.1
+host: localhost:38000
+user-agent: curl/8.13.0
+accept: application/json
+
+
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:56949
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760534968012
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 13:29:28 GMT
+Content-Type: application/json
+Content-Length: 138
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12478,"accountId":12789,"type":"Credit","date":"2025-09-28T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Received"}]
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:56950
+Timestamp: 1760534973031
+
+GET /local/accounts/12900/transactions HTTP/1.1
+host: localhost:38000
+user-agent: curl/8.13.0
+accept: application/json
+
+
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:56950
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760534973039
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 13:29:33 GMT
+Content-Type: application/json
+Content-Length: 270
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12922,"accountId":12900,"type":"Credit","date":"2025-09-28T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Received"},{"id":13033,"accountId":12900,"type":"Debit","date":"2025-09-28T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"}]
+--nLQbzX5J9pobnhp0yZmdD7O2lw8NWFWfY5hqU4Y--

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;TestAssets/copart&apos; to &apos;copart-api&apos;" description="Rename resource &apos;copart&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="copart" name="copart-api" stamp="1760619452266" updateReferences="true"/>
+</session>

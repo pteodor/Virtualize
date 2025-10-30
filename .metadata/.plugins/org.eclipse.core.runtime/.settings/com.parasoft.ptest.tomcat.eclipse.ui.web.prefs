@@ -1,0 +1,7 @@
+com.parasoft.xtest.tomcat.web.editors.AddServerDialog.host=localhost
+com.parasoft.xtest.tomcat.web.editors.AddServerDialog.name=production
+com.parasoft.xtest.tomcat.web.editors.AddServerDialog.password=tHBISrPrxc83P8Bp5reosw\=\=
+com.parasoft.xtest.tomcat.web.editors.AddServerDialog.user_name=admin
+eclipse.preferences.version=1
+ptest.preferences.version=1
+remote_virt_servers_xml=<?xml version\="1.0" encoding\="UTF-8"?>\n<root xmlVersion\="5">\n <RemoteStubServersConfiguration className\="com.parasoft.stub.deployment.RemoteStubServersConfiguration" version\="1.2">\n  <servers size\="1">\n   <RemoteStubServer className\="com.parasoft.stub.deployment.RemoteStubServer" index\="0" version\="1.2">\n    <displayName>production</displayName>\n    <protocol>http</protocol>\n    <host>localhost</host>\n    <port>9081</port>\n    <user>AA\=\=</user>\n    <password>AA\=\=</password>\n   </RemoteStubServer>\n  </servers>\n </RemoteStubServersConfiguration>\n</root>\n

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mergePnt id="executedTestsDetails">
+   <ExecutedTestsDetails functional="true" changeImpact="false" type="FT">
+      <Total total="1" pass="1" name="Passed / Total" time="0:00:00.025" authErr="0;" authFail="0;">
+         <Project total="1" pass="1" name="TestAssets" time="0:00:00.025" authErr="0;" id="TestAssets" authFail="0;">
+            <TestSuite ln="0" locRef="2" root="true" name="lookup/lookups-app/lookups" id="wk:///TestAssets/lookup/lookups-app/lookups" total="1" pass="1" time="0:00:00.025" authErr="0;" authFail="0;">
+               <TestSuite ln="0" locRef="1" name="LookupsArray.tst" id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst" total="1" pass="1" time="0:00:00.025" authErr="0;" authFail="0;">
+                  <TestSuite ln="0" locRef="1" name="Test Suite: Test Suite" id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst#0000000000" total="1" pass="1" time="0:00:00.025" authErr="0;" authFail="0;">
+                     <Test ln="0" auth="pteodor" locRef="1" name="Test 1: lookup POST" startTime="1761860545829" id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst#0000000000#0000000001" status="pass" total="1" pass="1" time="0:00:00.025" authErr="0;" authFail="0;"/>
+                  </TestSuite>
+               </TestSuite>
+            </TestSuite>
+         </Project>
+      </Total>
+   </ExecutedTestsDetails>
+</mergePnt>

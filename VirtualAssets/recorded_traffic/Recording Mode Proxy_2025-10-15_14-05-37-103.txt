@@ -1,0 +1,774 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58386
+Timestamp: 1760529941278
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58386
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529941284
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:41 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58388
+Timestamp: 1760529941356
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58388
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529941365
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:41 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58390
+Timestamp: 1760529942265
+
+GET /local/accounts/12345 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58390
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529942269
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:42 GMT
+Content-Type: application/json
+Content-Length: 68
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58391
+Timestamp: 1760529942277
+
+GET /local/accounts/12345/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58391
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529942296
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:42 GMT
+Content-Type: application/json
+Content-Length: 930
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12145,"accountId":12345,"type":"Credit","date":"2024-12-10T23:00:00.000Z","amount":300.00,"description":"Check # 1111"},{"id":12256,"accountId":12345,"type":"Debit","date":"2024-12-11T23:00:00.000Z","amount":100.00,"description":"Check # 1211"},{"id":12589,"accountId":12345,"type":"Debit","date":"2025-09-28T22:00:00.000Z","amount":1000.00,"description":"Funds Transfer Sent"},{"id":13255,"accountId":12345,"type":"Debit","date":"2025-10-02T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"},{"id":13477,"accountId":12345,"type":"Debit","date":"2025-10-02T22:00:00.000Z","amount":1000.00,"description":"Funds Transfer Sent"},{"id":13699,"accountId":12345,"type":"Debit","date":"2025-10-03T22:00:00.000Z","amount":0.00,"description":"Funds Transfer Sent"},{"id":14143,"accountId":12345,"type":"Debit","date":"2025-10-05T22:00:00.000Z","amount":1000.00,"description":"Bill Payment to Bank of America Visa"}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58392
+Timestamp: 1760529942363
+
+GET /local/accounts/12345 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58392
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529942369
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:42 GMT
+Content-Type: application/json
+Content-Length: 68
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55328
+Timestamp: 1760529947386
+
+GET /local/accounts/12345/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55328
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529947395
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:47 GMT
+Content-Type: application/json
+Content-Length: 930
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12145,"accountId":12345,"type":"Credit","date":"2024-12-10T23:00:00.000Z","amount":300.00,"description":"Check # 1111"},{"id":12256,"accountId":12345,"type":"Debit","date":"2024-12-11T23:00:00.000Z","amount":100.00,"description":"Check # 1211"},{"id":12589,"accountId":12345,"type":"Debit","date":"2025-09-28T22:00:00.000Z","amount":1000.00,"description":"Funds Transfer Sent"},{"id":13255,"accountId":12345,"type":"Debit","date":"2025-10-02T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"},{"id":13477,"accountId":12345,"type":"Debit","date":"2025-10-02T22:00:00.000Z","amount":1000.00,"description":"Funds Transfer Sent"},{"id":13699,"accountId":12345,"type":"Debit","date":"2025-10-03T22:00:00.000Z","amount":0.00,"description":"Funds Transfer Sent"},{"id":14143,"accountId":12345,"type":"Debit","date":"2025-10-05T22:00:00.000Z","amount":1000.00,"description":"Bill Payment to Bank of America Visa"}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55333
+Timestamp: 1760529948430
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55333
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529948437
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:48 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55334
+Timestamp: 1760529948487
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55334
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529948497
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:48 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55336
+Timestamp: 1760529949536
+
+GET /local/accounts/12456 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55336
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529949541
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:49 GMT
+Content-Type: application/json
+Content-Length: 65
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55337
+Timestamp: 1760529949550
+
+GET /local/accounts/12456/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55337
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529949556
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:49 GMT
+Content-Type: application/json
+Content-Length: 2
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55340
+Timestamp: 1760529949611
+
+GET /local/accounts/12456 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55340
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529949615
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:49 GMT
+Content-Type: application/json
+Content-Length: 65
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55345
+Timestamp: 1760529954638
+
+GET /local/accounts/12456/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55345
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529954643
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:54 GMT
+Content-Type: application/json
+Content-Length: 2
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55346
+Timestamp: 1760529955135
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55346
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529955141
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:55 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55347
+Timestamp: 1760529955186
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55347
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529955194
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:55 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55348
+Timestamp: 1760529956186
+
+GET /local/accounts/12567 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55348
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529956190
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:56 GMT
+Content-Type: application/json
+Content-Length: 66
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55349
+Timestamp: 1760529956199
+
+GET /local/accounts/12567/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55349
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529956205
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:56 GMT
+Content-Type: application/json
+Content-Length: 2
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55350
+Timestamp: 1760529956243
+
+GET /local/accounts/12567 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55350
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529956249
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:05:56 GMT
+Content-Type: application/json
+Content-Length: 66
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58540
+Timestamp: 1760529961262
+
+GET /local/accounts/12567/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58540
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529961267
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:01 GMT
+Content-Type: application/json
+Content-Length: 2
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58541
+Timestamp: 1760529961963
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58541
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529961967
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:01 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:58542
+Timestamp: 1760529962012
+
+GET /local/customers/12212/accounts HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:58542
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529962021
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:02 GMT
+Content-Type: application/json
+Content-Length: 739
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12345,"customerId":12212,"type":"CHECKING","balance":-2300.00},{"id":12456,"customerId":12212,"type":"CHECKING","balance":10.45},{"id":12567,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00},{"id":12789,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":12900,"customerId":12212,"type":"CHECKING","balance":0.00},{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00},{"id":13233,"customerId":12212,"type":"CHECKING","balance":100.00},{"id":13344,"customerId":12212,"type":"SAVINGS","balance":1231.10},{"id":54321,"customerId":12212,"type":"CHECKING","balance":1351.12}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55205
+Timestamp: 1760529963318
+
+GET /local/accounts/12678 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55205
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529963322
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:03 GMT
+Content-Type: application/json
+Content-Length: 66
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55206
+Timestamp: 1760529963331
+
+GET /local/accounts/12678/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55206
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529963336
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:03 GMT
+Content-Type: application/json
+Content-Length: 265
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12367,"accountId":12678,"type":"Debit","date":"2025-09-28T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"},{"id":13921,"accountId":12678,"type":"Debit","date":"2025-10-05T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55207
+Timestamp: 1760529963374
+
+GET /local/accounts/12678 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55207
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529963378
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:03 GMT
+Content-Type: application/json
+Content-Length: 66
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":12678,"customerId":12212,"type":"SAVINGS","balance":-100.00}
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:55208
+Timestamp: 1760529968404
+
+GET /local/accounts/12678/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+host: localhost:38000
+connection: keep-alive
+
+
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:55208
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760529968412
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:06:08 GMT
+Content-Type: application/json
+Content-Length: 265
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+[{"id":12367,"accountId":12678,"type":"Debit","date":"2025-09-28T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"},{"id":13921,"accountId":12678,"type":"Debit","date":"2025-10-05T22:00:00.000Z","amount":100.00,"description":"Funds Transfer Sent"}]
+--RLXjRIMO3FLYtjUJ35t5b1n5ty4yURD4qoHfO--

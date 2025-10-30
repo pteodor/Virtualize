@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mergePnt id="apiCoverage">
+  <APICoverage>
+    <service type="Unknown Service">
+      <resource id="http://localhost:9080/proxy">
+        <operation name="POST">
+          <test-ref id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst#0000000000#0000000001" pentest="false"/>
+        </operation>
+      </resource>
+    </service>
+  </APICoverage>
+</mergePnt>

@@ -1,0 +1,158 @@
+---
+parasoftVersion: 2025.2.0
+productVersion: 10.7.3
+schemaVersion: 3
+suite:
+  $type: TestSuite
+  name: Action Suite
+  hasEnvironmentConfig: true
+  environmentConfig:
+    environments:
+    - variables:
+      - name: HOST
+        value: localhost
+      - name: PORT
+        value: 9080
+      - name: PVA_PATH
+        value: /DataLearner
+      name: localhost
+      active: true
+  lastModifiedBy: pteodor
+  browserOptions:
+    browserType:
+      useDefault: false
+      type:
+        $type: CompositeBrowserType
+        browserTypes:
+        - $type: SingleBrowserType
+          typeValue: 0
+        - $type: SingleBrowserType
+          typeValue: 3
+  runConcurrently: true
+  tests:
+  - $type: ToolTest
+    name: Data Learning Tool
+    testID: 19
+    tool:
+      $type: CustomTool
+      iconName: DefaultTool
+      name: Data Learning Tool
+      config:
+        $type: CustomToolConfiguration
+        ConfigClassName: com.parasoft.soavirt.tool.datalearningtool.DataLearningTool
+        values:
+          customValueMap:
+          - character_encoding
+          - $type: MultiValueCustomValue
+          - data_reuse
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: update
+          - dr_host
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: localhost
+          - dr_name
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: DataLearningExample
+          - dr_password
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: PasswordTestValue
+                password: AwAAABh0SEJJU3JQcnhjODNQOEJwNXJlb3N3PT0=
+          - dr_port
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: 2424
+          - dr_username
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: admin
+          - filename_pattern
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: DataLearner_*.txt
+          - host
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: "${HOST}"
+          - local_dir
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: .
+          - log_level
+          - $type: MultiValueCustomValue
+          - password
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: PasswordTestValue
+                password: AwAAABh0SEJJU3JQcnhjODNQOEJwNXJlb3N3PT0=
+          - port
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: "${PORT}"
+          - remote_server
+          - $type: MultiValueCustomValue
+          - server_dir
+          - $type: MultiValueCustomValue
+          - template_file
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: DataLearningExample.traffictemplate
+          - username
+          - $type: MultiValueCustomValue
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: admin
+        className: com.parasoft.soavirt.tool.datalearningtool.DataLearningTool
+        name: Data Learning Tool

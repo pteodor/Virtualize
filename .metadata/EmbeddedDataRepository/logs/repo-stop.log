@@ -1,0 +1,6 @@
+MongoDB shell version v3.6.8
+connecting to: mongodb://127.0.0.1:9100/admin
+MongoDB server version: 3.6.8
+2025-10-30T11:37:32.193+0100 I NETWORK  [thread1] Socket recv() Istniejące połączenie zostało gwałtownie zamknięte przez zdalnego hosta. 127.0.0.1:9100
+2025-10-30T11:37:32.193+0100 I NETWORK  [thread1] SocketException: remote: (NONE):0 error: SocketException socket exception [RECV_ERROR] server [127.0.0.1:9100] 
+server should be down...

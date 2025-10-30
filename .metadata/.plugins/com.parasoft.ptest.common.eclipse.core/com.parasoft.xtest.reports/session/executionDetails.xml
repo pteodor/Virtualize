@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mergePnt id="executedTestsDetails">
+  <ExecutedTestsDetails>
+    <TestSuite ln="0" locRef="2" root="true" name="lookup/lookups-app/lookups" id="wk:///TestAssets/lookup/lookups-app/lookups"/>
+    <TestSuite ln="0" locRef="1" name="LookupsArray.tst" id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst"/>
+    <TestSuite ln="0" locRef="1" name="Test Suite: Test Suite" id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst#0000000000"/>
+    <Test ln="0" auth="pteodor" locRef="1" name="Test 1: lookup POST" startTime="1761860545829" id="wk:///TestAssets/lookup/lookups-app/lookups/LookupsArray.tst#0000000000#0000000001" status="pass"/></ExecutedTestsDetails></mergePnt>

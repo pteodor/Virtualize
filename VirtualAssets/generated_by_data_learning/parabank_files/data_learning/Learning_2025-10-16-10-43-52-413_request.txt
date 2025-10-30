@@ -1,0 +1,11 @@
+--3zqom30Q23XZ9ITEsSxffBDCMaa1usVZmRStJuy
+Content-Type: text/plain; charset=UTF-8
+Secure: false
+
+GET /accounts/12678/transactions HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+connection: keep-alive
+

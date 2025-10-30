@@ -1,0 +1,46 @@
+<proxyConfiguration xmlVersion="5" productVersion="0">
+ <ProxyConfiguration className="com.parasoft.stub.proxy.ProxyConfiguration" version="1.3.3">
+  <lastModifiedBy>pteodor</lastModifiedBy>
+  <id>82a9d547-2440-45c5-9a60-68de5c732ad4-1760687859179</id>
+  <proxies size="1">
+   <HttpProxyConnection className="com.parasoft.stub.proxy.HttpProxyConnection" index="0" version="1.13.4">
+    <append>true</append>
+    <file>recorded_traffic\%n_%d_%t.txt</file>
+    <host>null</host>
+    <port>80</port>
+    <validStatusCodes>100-399</validStatusCodes>
+    <listenerId>_eb169ce-48ad-486a-a8e8-977312af7f09</listenerId>
+    <listenPath>/enrichment/graphql</listenPath>
+    <HttpProxyTargetConnection className="com.parasoft.stub.proxy.HttpProxyTargetConnection" version="1.2">
+     <keystoreType>PKCS12</keystoreType>
+     <truststoreType>PKCS12</truststoreType>
+     <forwardPath>/enrichment/graphql</forwardPath>
+     <host>localhost</host>
+     <port>9080</port>
+    </HttpProxyTargetConnection>
+    <HttpProxyTargetConnection className="com.parasoft.stub.proxy.HttpProxyTargetConnection" version="1.2">
+     <keystoreType>PKCS12</keystoreType>
+     <truststoreType>PKCS12</truststoreType>
+     <forwardPath>/enrichment/graphqlVirtual</forwardPath>
+     <host>host.virt.internal</host>
+     <port>80</port>
+    </HttpProxyTargetConnection>
+   </HttpProxyConnection>
+  </proxies>
+  <httpListeners size="1">
+   <HttpListener className="com.parasoft.stub.proxy.HttpListener" index="0" version="1.3">
+    <portSettings size="1">
+     <HttpListenerPort className="com.parasoft.stub.proxy.HttpListenerPort" index="0" version="1.3">
+      <keystorePass>AA==</keystorePass>
+      <keystoreType>PKCS12</keystoreType>
+      <truststorePass>AA==</truststorePass>
+      <truststoreType>PKCS12</truststoreType>
+      <port>38002</port>
+     </HttpListenerPort>
+    </portSettings>
+    <id>_eb169ce-48ad-486a-a8e8-977312af7f09</id>
+    <name>EsureGraphQL</name>
+   </HttpListener>
+  </httpListeners>
+ </ProxyConfiguration>
+</proxyConfiguration>

@@ -1,0 +1,486 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531573269
+
+GET /local/accounts/12900 HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531573273
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:32:53 GMT
+Content-Type: application/xml
+Content-Length: 162
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>12900</id><customerId>12212</customerId><type>CHECKING</type><balance>0.00</balance></account>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531582678
+
+GET /local/accounts/13011 HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531582681
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:33:02 GMT
+Content-Type: application/xml
+Content-Length: 164
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>13011</id><customerId>12212</customerId><type>CHECKING</type><balance>100.00</balance></account>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531592868
+
+GET /local/accounts/13122 HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531592871
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:33:12 GMT
+Content-Type: application/xml
+Content-Length: 165
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>13122</id><customerId>12212</customerId><type>CHECKING</type><balance>1100.00</balance></account>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531600443
+
+GET /local/accounts/13233 HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531600447
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:33:20 GMT
+Content-Type: application/xml
+Content-Length: 164
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>13233</id><customerId>12212</customerId><type>CHECKING</type><balance>100.00</balance></account>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531609504
+
+GET /local/accounts/13344 HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531609511
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:33:29 GMT
+Content-Type: application/xml
+Content-Length: 164
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>13344</id><customerId>12212</customerId><type>SAVINGS</type><balance>1231.10</balance></account>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531614043
+
+GET /local/accounts/54321 HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531614047
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:33:34 GMT
+Content-Type: application/xml
+Content-Length: 165
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>54321</id><customerId>12212</customerId><type>CHECKING</type><balance>1351.12</balance></account>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531665621
+
+GET /local/accounts/12900/transactions HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531665646
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:34:25 GMT
+Content-Type: application/xml
+Content-Length: 458
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>12922</id><accountId>12900</accountId><type>Credit</type><date>2025-09-28T22:00:00.000Z</date><amount>100.00</amount><description>Funds Transfer Received</description></transaction><transaction><id>13033</id><accountId>12900</accountId><type>Debit</type><date>2025-09-28T22:00:00.000Z</date><amount>100.00</amount><description>Funds Transfer Sent</description></transaction></transactions>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531677465
+
+GET /local/accounts/13011/transactions HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531677472
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:34:37 GMT
+Content-Type: application/xml
+Content-Length: 265
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>13144</id><accountId>13011</accountId><type>Credit</type><date>2025-09-28T22:00:00.000Z</date><amount>100.00</amount><description>Funds Transfer Received</description></transaction></transactions>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531681170
+
+GET /local/accounts/13122/transactions HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531681176
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:34:41 GMT
+Content-Type: application/xml
+Content-Length: 659
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>13366</id><accountId>13122</accountId><type>Credit</type><date>2025-10-02T22:00:00.000Z</date><amount>100.00</amount><description>Funds Transfer Received</description></transaction><transaction><id>13588</id><accountId>13122</accountId><type>Credit</type><date>2025-10-02T22:00:00.000Z</date><amount>1000.00</amount><description>Funds Transfer Received</description></transaction><transaction><id>13810</id><accountId>13122</accountId><type>Debit</type><date>2025-10-03T22:00:00.000Z</date><amount>0.00</amount><description>Funds Transfer Received</description></transaction></transactions>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531684627
+
+GET /local/accounts/13233/transactions HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531684632
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:34:44 GMT
+Content-Type: application/xml
+Content-Length: 264
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>14032</id><accountId>13233</accountId><type>Debit</type><date>2025-10-05T22:00:00.000Z</date><amount>100.00</amount><description>Funds Transfer Received</description></transaction></transactions>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531694679
+
+GET /local/accounts/13344/transactions HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531694685
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:34:54 GMT
+Content-Type: application/xml
+Content-Length: 459
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>14254</id><accountId>13344</accountId><type>Debit</type><date>2025-10-10T22:00:00.000Z</date><amount>1000.00</amount><description>Funds Transfer Sent</description></transaction><transaction><id>14365</id><accountId>13344</accountId><type>Debit</type><date>2025-10-10T22:00:00.000Z</date><amount>1000.00</amount><description>Funds Transfer Received</description></transaction></transactions>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:63139
+Timestamp: 1760531698590
+
+GET /local/accounts/54321/transactions HTTP/1.1
+host: localhost:38000
+connection: keep-alive
+sec-ch-ua: "Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+upgrade-insecure-requests: 1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-fetch-site: none
+sec-fetch-mode: navigate
+sec-fetch-user: ?1
+sec-fetch-dest: document
+accept-encoding: gzip, deflate, br, zstd
+accept-language: en-GB,en;q=0.9,pl;q=0.8,en-US;q=0.7,zh-CN;q=0.6,zh;q=0.5
+cookie: jenkins-timestamper-offset=-7200000; JSESSIONID.269a91f0=node0ei3aponvwnlm1s92x8g5xsnm71.node0; JSESSIONID=06C68AE19DA72AE542CF9DCA9239D853
+
+
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:63139
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1760531698598
+
+HTTP/1.1 200 
+Date: Wed, 15 Oct 2025 12:34:58 GMT
+Content-Type: application/xml
+Content-Length: 459
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+<?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>12700</id><accountId>54321</accountId><type>Credit</type><date>2025-09-28T22:00:00.000Z</date><amount>1000.00</amount><description>Funds Transfer Received</description></transaction><transaction><id>12811</id><accountId>54321</accountId><type>Debit</type><date>2025-09-28T22:00:00.000Z</date><amount>100.00</amount><description>Funds Transfer Sent</description></transaction></transactions>
+--2kD4nIhZcSEdIpf8ksRUjZQYfhkUuL--

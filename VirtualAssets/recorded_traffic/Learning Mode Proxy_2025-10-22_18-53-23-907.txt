@@ -1,0 +1,34 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=mDRAJGzaG2Z1Dy09uuD3uiY9Ek5AisXrNVGYFWE
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--mDRAJGzaG2Z1Dy09uuD3uiY9Ek5AisXrNVGYFWE
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 0:0:0:0:0:0:0:1:56599
+Timestamp: 1761152003885
+
+GET /learn/accounts/13011 HTTP/1.1
+user-agent: curl/8.13.0
+accept: application/json
+
+
+--mDRAJGzaG2Z1Dy09uuD3uiY9Ek5AisXrNVGYFWE
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 0:0:0:0:0:0:0:1:56599
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1761152003904
+
+HTTP/1.1 200 
+Date: Wed, 22 Oct 2025 16:53:23 GMT
+Content-Type: application/json
+Content-Length: 66
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":13011,"customerId":12212,"type":"CHECKING","balance":100.00}
+--mDRAJGzaG2Z1Dy09uuD3uiY9Ek5AisXrNVGYFWE--

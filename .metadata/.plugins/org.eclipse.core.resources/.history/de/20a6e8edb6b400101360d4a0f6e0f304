@@ -1,0 +1,12 @@
+--CRYsUSQxYJfJxcb6WoHlQjU1KbdO9E
+Content-Type: text/plain; charset=UTF-8
+Timestamp: 1761735587000
+
+HTTP/1.1 200 
+Content-Type: application/json;charset=UTF-8
+Content-Length: 70
+Date: Wed, 29 Oct 2025 10:59:47 GMT
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"firstName":"John","lastName":"Smith","city":"Manchester","age":"36"}

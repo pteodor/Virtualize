@@ -1,0 +1,34 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=NecmwLYFVGx3eAPCcZJ6nk2I2FdoIalxHv
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--NecmwLYFVGx3eAPCcZJ6nk2I2FdoIalxHv
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:30803
+Secure: false
+Source-Address: 127.0.0.1:60471
+Timestamp: 1761212827590
+
+POST /proxy HTTP/1.1
+content-type: application/json; charset=UTF-8
+content-length: 48
+
+{"lookupName":"ServiceRequestCancellationReaso"}
+--NecmwLYFVGx3eAPCcZJ6nk2I2FdoIalxHv
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:60471
+Secure: false
+Source-Address: 127.0.0.1:30803
+Timestamp: 1761212827594
+
+HTTP/1.1 200 
+date: Mon, 06 Oct 2025 10:45:14 GMT
+x-request-id: cb586f04-9b8d-4bf5-ac43-45bd9d49c641
+server: istio-envoy
+x-envoy-upstream-service-time: 2
+content-type: application/json
+Content-Length: 663
+
+[{"lookupName":"ServiceRequestCancellationReaso","lookupElements":[{"code":"RetentionOfVehicle","value":"Retention of Vehicle"},{"code":"CustomerNotClaiming","value":"Customer not claiming"},{"code":"Repudiation","value":"Repudiation"},{"code":"CustomerClaimingThroughTPI","value":"Customer claiming through TPI"},{"code":"VehicleRepairable","value":"Vehicle Repairable"},{"code":"VehicleStolenBeforeUplift","value":"Vehicle stolen before uplift"}]},{"lookupName":"Title","lookupElements":[{"code":"003","value":"Mr"},{"code":"004","value":"Mrs"},{"code":"002","value":"Miss"},{"code":"005","value":"Ms"},{"code":"001","value":"Dr"},{"code":"106","value":"Mx"}]}]
+--NecmwLYFVGx3eAPCcZJ6nk2I2FdoIalxHv--

@@ -1,0 +1,46 @@
+<proxyConfiguration xmlVersion="5" productVersion="0">
+ <ProxyConfiguration className="com.parasoft.stub.proxy.ProxyConfiguration" version="1.3.3">
+  <lastModifiedBy>pteodor</lastModifiedBy>
+  <id>402fcc1a-24c9-473f-8c33-6ab02a1befa9-1761212687938</id>
+  <proxies size="1">
+   <HttpProxyConnection className="com.parasoft.stub.proxy.HttpProxyConnection" index="0" version="1.13.4">
+    <append>true</append>
+    <file>recorded_traffic\%n_%d_%t.txt</file>
+    <host>null</host>
+    <port>80</port>
+    <validStatusCodes>100-399</validStatusCodes>
+    <activeTarget>1</activeTarget>
+    <listenPath>/proxy</listenPath>
+    <HttpProxyTargetConnection className="com.parasoft.stub.proxy.HttpProxyTargetConnection" version="1.2">
+     <keystoreType>PKCS12</keystoreType>
+     <truststoreType>PKCS12</truststoreType>
+     <forwardPath>/lookup/lookups-app/lookups/LookupsArray</forwardPath>
+     <host>localhost</host>
+     <port>9080</port>
+    </HttpProxyTargetConnection>
+    <HttpProxyTargetConnection className="com.parasoft.stub.proxy.HttpProxyTargetConnection" version="1.2">
+     <keystoreType>PKCS12</keystoreType>
+     <truststoreType>PKCS12</truststoreType>
+     <forwardPath>/lookup/lookups-app/lookups/LookupsArrayRec</forwardPath>
+     <host>host.virt.internal</host>
+     <port>80</port>
+    </HttpProxyTargetConnection>
+   </HttpProxyConnection>
+  </proxies>
+  <httpListeners size="1">
+   <HttpListener className="com.parasoft.stub.proxy.HttpListener" index="0" version="1.3">
+    <portSettings size="1">
+     <HttpListenerPort className="com.parasoft.stub.proxy.HttpListenerPort" index="0" version="1.3">
+      <keystorePass>AA==</keystorePass>
+      <keystoreType>PKCS12</keystoreType>
+      <truststorePass>AA==</truststorePass>
+      <truststoreType>PKCS12</truststoreType>
+      <port>30803</port>
+     </HttpListenerPort>
+    </portSettings>
+    <id>d19d219b-6d4a-4d2c-821c-313707848058</id>
+    <name>Lookup Proxy</name>
+   </HttpListener>
+  </httpListeners>
+ </ProxyConfiguration>
+</proxyConfiguration>

@@ -1,0 +1,76 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=423dxnu94ln6iMlJZwmXruB2Ko95zB
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--423dxnu94ln6iMlJZwmXruB2Ko95zB
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:38002
+Secure: false
+Source-Address: 127.0.0.1:51653
+Timestamp: 1760885459620
+
+POST /enrichment/graphql HTTP/1.1
+content-type: application/json; charset=UTF-8
+content-length: 174
+
+{"query":"{\n  getUserDetails(userId: \"USER123\") {\n    firstName\n    lastName\n    phoneNumber\n    phoneExtension\n    email\n  }\n}\n","variables":{"userId":"USER123"}}
+--423dxnu94ln6iMlJZwmXruB2Ko95zB
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:51653
+Secure: false
+Source-Address: 127.0.0.1:38002
+Timestamp: 1760885459624
+
+HTTP/1.1 200 
+server: istio-envoy
+x-envoy-upstream-service-time: 231
+expires: 0
+vary: Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+x-frame-options: deny
+strict-transport-security: max-age=31536000 ; includeSubDomains
+pragma: no-cache
+set-cookie: JSESSIONID=28AE4153ECBEA51FB4BB33ED496C22BE; Path=/enrichment-app; Secure; HttpOnly
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+content-type: appliaction/json
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+Content-Length: 133
+
+{"data":{"getUserDetails":{"firstName":"QA","lastName":"QA user","phoneNumber":null,"phoneExtension":null,"email":"bond@gmail.com"}}}
+--423dxnu94ln6iMlJZwmXruB2Ko95zB
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:38002
+Secure: false
+Source-Address: 127.0.0.1:51656
+Timestamp: 1760885461311
+
+POST /enrichment/graphql HTTP/1.1
+content-type: application/json; charset=UTF-8
+content-length: 725
+
+{"query":"{\n  getEsrClaimImageByNumber(claimNumber: \"ESR123456\") {\n    claimsPolicy {\n      brandCd\n    }\n    reportingParty {\n      reportingPartyContactDetails {\n        contactMethodCd\n        phoneNumber\n        phoneTypeCd\n      }\n      reportingPartyAddressContact {\n        addressLine1\n        addressLine2\n        addressTypeCd\n        city\n        countryCd\n        county\n        displayValue\n        houseName\n        houseNumber\n        postalCode\n        seqNo\n        streetName\n        subPremises\n      }\n      firstName\n      lastName\n      middleName\n      nameTypeCd\n      relationShipToInsuredCd\n      reportingPartyType\n      lossDt\n      reportedDt\n    }\n  }\n}\n"}
+--423dxnu94ln6iMlJZwmXruB2Ko95zB
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:51656
+Secure: false
+Source-Address: 127.0.0.1:38002
+Timestamp: 1760885461317
+
+HTTP/1.1 200 
+server: istio-envoy
+x-envoy-upstream-service-time: 1025
+expires: 0
+vary: Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+x-frame-options: deny
+strict-transport-security: max-age=31536000 ; includeSubDomains
+pragma: no-cache
+set-cookie: JSESSIONID=28AE4153ECBEA51FB4BB33ED496C22BE; Path=/enrichment-app; Secure; HttpOnly
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+content-type: appliaction/json
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+Content-Length: 794
+
+{"data":{"getEsrClaimImageByNumber":{"claimsPolicy":{"brandCd":"esure"},"reportingParty":{"reportingPartyContactDetails":[{"contactMethodCd":"PHONE","phoneNumber":"07777000000","phoneTypeCd":"MOBILE"},{"contactMethodCd":"EMAIL","phoneNumber":null,"phoneTypeCd":null}],"reportingPartyAddressContact":{"addressLine1":null,"addressLine2":null,"addressTypeCd":"contact","city":"London","countryCd":"GB","county":null,"displayValue":"London, E1 6AN, GB","houseName":null,"houseNumber":"1","postalCode":"E1 6AN","seqNo":1,"streetName":"Garlands Road","subPremises":null},"firstName":"Aron-iUwKqbI","lastName":"CollierUwsqHaA","middleName":null,"nameTypeCd":"IND","relationShipToInsuredCd":"SELF","reportingPartyType":"FIRST","lossDt":"2025-10-06T08:44:21.545Z","reportedDt":"2025-10-06T10:43:00Z"}}}}
+--423dxnu94ln6iMlJZwmXruB2Ko95zB--

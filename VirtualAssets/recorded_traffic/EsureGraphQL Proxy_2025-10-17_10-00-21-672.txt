@@ -1,0 +1,86 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=uHf3xCu3ACReVvteHvmVxOzLKeThclW7
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--uHf3xCu3ACReVvteHvmVxOzLKeThclW7
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:38002
+Secure: false
+Source-Address: 127.0.0.1:53219
+Timestamp: 1760688032375
+
+POST /enrichment/graphql HTTP/1.1
+content-type: application/json; charset=UTF-8
+content-length: 732
+
+{"query":"query {\n  getEsrClaimImageByNumber(claimNumber: \"ESR1234567\") {\n    claimsPolicy {\n      brandCd\n    }\n    reportingParty {\n      reportingPartyContactDetails {\n        contactMethodCd\n        phoneNumber\n        phoneTypeCd\n      }\n      reportingPartyAddressContact {\n        addressLine1\n        addressLine2\n        addressTypeCd\n        city\n        countryCd\n        county\n        displayValue\n        houseName\n        houseNumber\n        postalCode\n        seqNo\n        streetName\n        subPremises\n      }\n      firstName\n      lastName\n      middleName\n      nameTypeCd\n      relationShipToInsuredCd\n      reportingPartyType\n      lossDt\n      reportedDt\n    }\n  }\n}\n"}
+--uHf3xCu3ACReVvteHvmVxOzLKeThclW7
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:53219
+Secure: false
+Source-Address: 127.0.0.1:38002
+Timestamp: 1760688032380
+
+HTTP/1.1 200 
+server: istio-envoy
+x-envoy-upstream-service-time: 1025
+expires: 0
+vary: Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+x-frame-options: deny
+strict-transport-security: max-age=31536000 ; includeSubDomains
+pragma: no-cache
+set-cookie: JSESSIONID=28AE4153ECBEA51FB4BB33ED496C22BE; Path=/enrichment-app; Secure; HttpOnly
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+content-type: appliaction/json
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+Content-Length: 794
+
+{"data":{"getEsrClaimImageByNumber":{"claimsPolicy":{"brandCd":"esure"},"reportingParty":{"reportingPartyContactDetails":[{"contactMethodCd":"PHONE","phoneNumber":"07777000000","phoneTypeCd":"MOBILE"},{"contactMethodCd":"EMAIL","phoneNumber":null,"phoneTypeCd":null}],"reportingPartyAddressContact":{"addressLine1":null,"addressLine2":null,"addressTypeCd":"contact","city":"London","countryCd":"GB","county":null,"displayValue":"London, E1 6AN, GB","houseName":null,"houseNumber":"1","postalCode":"E1 6AN","seqNo":1,"streetName":"Garlands Road","subPremises":null},"firstName":"Aron-iUwKqbI","lastName":"CollierUwsqHaA","middleName":null,"nameTypeCd":"IND","relationShipToInsuredCd":"SELF","reportingPartyType":"FIRST","lossDt":"2025-10-06T08:44:21.545Z","reportedDt":"2025-10-06T10:43:00Z"}}}}
+--uHf3xCu3ACReVvteHvmVxOzLKeThclW7
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:38002
+Secure: false
+Source-Address: 127.0.0.1:53220
+Timestamp: 1760688042957
+
+POST /enrichment/graphql HTTP/1.1
+host: localhost:38002
+content-type: application/json; charset=UTF-8
+content-length: 732
+
+{"query":"query {\n  getEsrClaimImageByNumber(claimNumber: \"ESR1234568\") {\n    claimsPolicy {\n      brandCd\n    }\n    reportingParty {\n      reportingPartyContactDetails {\n        contactMethodCd\n        phoneNumber\n        phoneTypeCd\n      }\n      reportingPartyAddressContact {\n        addressLine1\n        addressLine2\n        addressTypeCd\n        city\n        countryCd\n        county\n        displayValue\n        houseName\n        houseNumber\n        postalCode\n        seqNo\n        streetName\n        subPremises\n      }\n      firstName\n      lastName\n      middleName\n      nameTypeCd\n      relationShipToInsuredCd\n      reportingPartyType\n      lossDt\n      reportedDt\n    }\n  }\n}\n"}
+--uHf3xCu3ACReVvteHvmVxOzLKeThclW7
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:53220
+Secure: false
+Source-Address: 127.0.0.1:38002
+Timestamp: 1760688042959
+
+HTTP/1.1 404 
+
+Could not find a valid Message Responder to respond to this request.
+Be sure you have a Message Responder with correlation criteria that match this message.
+1 virtual asset attempted to process this request: 
+enrichment/graphql
+	getEsrClaimImageByNumber
+		Correlation type: Transport
+			Disabled : true
+		Correlation type: Request Body
+			[criteria=/GraphQL/GraphQLQuery/Query/SelectionSet/getEsrClaimImageByNumber/Arguments/claimNumber/text()="ESR1234567", expected=true, actual=false, results=false]
+
+Server hostname: alchemist
+Request : 
+
+POST /enrichment/graphql HTTP/1.1
+host: localhost:38002
+content-type: application/json; charset=UTF-8
+content-length: 732
+parasoftproxyhops: 1
+parasoftproxypath: EsureGraphQL Proxy /enrichment/graphql
+
+
+
+{"query":"query {\n  getEsrClaimImageByNumber(claimNumber: \"ESR1234568\") {\n    claimsPolicy {\n      brandCd\n    }\n    reportingParty {\n      reportingPartyContactDetails {\n        contactMethodCd\n        phoneNumber\n        phoneTypeCd\n      }\n      reportingPartyAddressContact {\n        addressLine1\n        addressLine2\n        addressTypeCd\n        city\n        countryCd\n        county\n        displayValue\n        houseName\n        houseNumber\n        postalCode\n        seqNo\n        streetName\n        subPremises\n      }\n      firstName\n      lastName\n      middleName\n      nameTypeCd\n      relationShipToInsuredCd\n      reportingPartyType\n      lossDt\n      reportedDt\n    }\n  }\n}\n"}.
+--uHf3xCu3ACReVvteHvmVxOzLKeThclW7--

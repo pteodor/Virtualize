@@ -1,0 +1,1604 @@
+---
+parasoftVersion: 2025.2.0
+productVersion: 10.7.3
+schemaVersion: 8
+suite:
+  $type: TestSuite
+  name: EnrichmentGraphQLRecord
+  hasEnvironmentConfig: true
+  lastModifiedBy: pteodor
+  performance:
+    groups:
+    - id: 1
+      name: EnrichmentGraphQLRecord
+  dataSources:
+  - id: ds_1760688232399_2035034938
+    impl:
+      $type: Repository
+      cacheEnabled: false
+      dataSetName: getEsrClaimImageByNumber
+      config:
+        $type: MongoDataRepositoryConfiguration
+        id: null
+        host: localhost
+        port: 2424
+        db: EsureGraphQL_generated
+        username: AwAAABh0SEJJU3JQcnhjODNQOEJwNXJlb3N3PT0=
+        password: AwAAABh0SEJJU3JQcnhjODNQOEJwNXJlb3N3PT0=
+    name: getEsrClaimImageByNumber
+    useAllRows: true
+  tests:
+  - $type: ClientTesterTest
+    name: getEsrClaimImageByNumber
+    testID: 1
+    performanceGroup: 1
+    tool:
+      $type: MessageResponder
+      dataSourceNames:
+      - getEsrClaimImageByNumber
+      iconName: TestClient
+      name: getEsrClaimImageByNumber
+      scpKeys:
+      - name: conversationID
+        value:
+          fixedValue:
+            $type: StringTestValue
+      wsaKeys:
+      - name: MessageID
+        value:
+          values:
+          - $type: MessageIDTestValue
+          fixedValue:
+            $type: StringTestValue
+      outputTools:
+      - $type: DataGeneratorTool
+        dataSourceNames:
+        - getEsrClaimImageByNumber
+        allowToolbar: false
+        iconName: DataGeneratorTool
+        name: Data Generator Tool
+        generators:
+        - $type: DateTimeGenerator
+          inputFormat:
+            values:
+            - $type: ScriptedValue
+            fixedValue:
+              $type: StringTestValue
+              inputFormat: yyyy-MM-dd hh:mm:ss a
+          outputFormat:
+            values:
+            - $type: ScriptedValue
+            fixedValue:
+              $type: StringTestValue
+              outputFormat: yyyy-MM-dd hh:mm:ss a
+          outputTimeZone:
+            values:
+            - $type: ScriptedValue
+            fixedValue:
+              $type: StringTestValue
+              outputTimeZone: Etc/GMT-1
+          outputLocale:
+            values:
+            - $type: ScriptedValue
+            fixedValue:
+              $type: StringTestValue
+              outputLocale: en_GB
+            parameterizedValue:
+              column: 1. Date/Time
+          offsetWeeks:
+            values:
+            - $type: ScriptedValue
+            fixedValue:
+              $type: StringTestValue
+              offsetWeeks: -2
+          offsetHours:
+            values:
+            - $type: ScriptedValue
+            fixedValue:
+              $type: StringTestValue
+              offsetHours: -1
+          name: Date/Time
+        virtualDSCreator:
+          writableColumns:
+          - match: ""
+            customName: lossDtDataGenerator
+      preRequestHeader:
+        $type: NamedToolOutputProvider
+        menuName: Transport Header
+        name: Pre-correlation Incoming Transport Header
+      xmlPreRequestOutput:
+        $type: NamedXMLToolOutputProvider
+        menuName: Payload
+        name: Pre-correlation Incoming Request
+      preRequestAttachmentOutputProvider:
+        menuName: Attachment
+        name: Pre-correlation Incoming Attachment
+      jmsOutputProvider:
+        $type: JMSOutputProvider
+        name: Incoming JMS Message
+        menuName: Incoming JMS Message
+      attachmentOutputProvider:
+        menuName: Attachment
+        name: Incoming Attachment
+      requestHeader:
+        $type: NamedToolOutputProvider
+        menuName: Transport Header
+        name: Incoming Transport Header
+      responseHeader:
+        $type: NamedToolOutputProvider
+        menuName: Transport Header
+        name: Outgoing Transport Header
+      xmlResponseOutput:
+        $type: ResponderXMLToolOutputProvider
+        menuName: Payload
+        name: Outgoing Response
+      trafficObjectOutput:
+        $type: ObjectOutputProvider
+        name: Traffic Object
+      protocol: 6
+      mode: 1
+      timeout: 30
+      dsXmlCorrelations:
+      - $type: XMLDataSourceCorrelation
+        xPathExpressions:
+        - /GraphQL/GraphQLQuery/Query/SelectionSet/getEsrClaimImageByNumber/Arguments/claimNumber/text()
+        columnName: claimNumber
+      fileResponderExcludes:
+        properties:
+        - $type: StringNameValuePair
+          name: '*'
+          value:
+            fixedValue:
+              $type: StringTestValue
+              value: "[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}([.][0-9]{1,3})?(([+-][0-9]{2}:[0-9]{2})|Z)?"
+          string: ""
+      fileResponderCacheUUID: 47e60319-d2b0-4d62-855a-18874d8cf7b7
+      definitionType: 0
+      incomingConversionDelegate:
+        conversionStrategy:
+          dataFormatName: GraphQL
+          conversionStrategyId: graphql
+          conversionStrategyClassName: com.parasoft.xml.convert.graphql.GraphQLConversionStrategy
+        requestConvertPayloadOption: CONVERT
+        useSingleMessageFormat: false
+      hasServiceInfo: true
+      serviceInfo:
+        serviceDescriptor:
+          $type: StandardServiceDescriptor
+          location: ""
+      poxFormInputValue:
+        value:
+          $type: ElementValue
+          writeType: true
+          type:
+            $type: ElementType
+            localName: ""
+            bodyType:
+              $type: ComplexType
+              name: anonymous
+              compositor: true
+              compositorObj:
+                $type: SequenceCompositor
+          replacedColumn: ""
+          values:
+          - $type: ComplexValue
+            replacedColumn: ""
+            compositorValue: true
+            compositorValueObj:
+              replacedColumn: ""
+              values:
+                $type: CompositorValueSetCollectionSet
+                set:
+                - $type: CompositorValueSet
+      responseMessageType: Plain XML
+      messageForwardProvider:
+        $type: MessageForwardOutputProvider
+        menuName: Traffic
+        name: Traffic
+      clientTesterSoapCall: true
+      soapCall:
+        $type: ClientTesterSoapCall
+        soapMethod: true
+        soapMethodObj:
+          beautify: false
+          serviceAddress:
+            $type: SOAPServiceAddress
+            address: ""
+        inputMode: 7
+        inputUsable: true
+        literal:
+          use: 1
+          text:
+            ClientTester_LiteralMessage: ""
+            type: application/json
+        userMethod: true
+        xmlBuilder: true
+        formXML:
+          rootNodeExists: true
+          rootNode:
+            $type: XMLElementNode
+            value: ""
+            name: Envelope
+            namespace: true
+            prefix: SOAP-ENV
+            uri: http://schemas.xmlsoap.org/soap/envelope/
+            showAttributes: true
+            childNodes:
+            - $type: XMLNamespaceNode
+              prefix: SOAP-ENV
+              uri: http://schemas.xmlsoap.org/soap/envelope/
+            - $type: XMLNamespaceNode
+              prefix: xsd
+              uri: http://www.w3.org/2001/XMLSchema
+            - $type: XMLNamespaceNode
+              prefix: xsi
+              uri: http://www.w3.org/2001/XMLSchema-instance
+            - $type: XMLElementNode
+              value: ""
+              name: Body
+              namespace: true
+              prefix: SOAP-ENV
+              uri: http://schemas.xmlsoap.org/soap/envelope/
+              showAttributes: true
+              childNodes:
+              - $type: XMLElementNode
+                value: ""
+                name: Placeholder
+                showAttributes: true
+                childNodes:
+                - $type: XMLNamespaceNode
+                  prefix: ""
+                  uri: ""
+                - $type: XMLAttributeNode
+                  value: http://schemas.xmlsoap.org/soap/encoding/
+                  name: encodingStyle
+                  namespace: true
+                  prefix: SOAP-ENV
+                  uri: http://schemas.xmlsoap.org/soap/envelope/
+        formJsonResource:
+          httpMethod: GET
+        formJson:
+          value:
+            $type: ElementValue
+            writeType: true
+            type:
+              $type: ElementType
+              localName: getEsrClaimImageByNumberResponse
+              bodyType:
+                $type: ComplexType
+                attributes:
+                - ns: ""
+                  name: type
+                  fixed: object
+                  contentType:
+                    $type: StringType
+                    _id: 1
+                  required: true
+                name: getEsrClaimImageByNumberResponseType
+                compositor: true
+                compositorObj:
+                  $type: AllCompositor
+                  types:
+                  - $type: ElementType
+                    minOccurs: 0
+                    nillable: true
+                    localName: data
+                    bodyType:
+                      $type: ComplexType
+                      attributes:
+                      - ns: ""
+                        name: type
+                        fixed: object
+                        contentType:
+                          $type: StringType
+                          _ref: 1
+                        required: true
+                      name: dataType
+                      compositor: true
+                      compositorObj:
+                        $type: AllCompositor
+                        types:
+                        - $type: ElementType
+                          minOccurs: 0
+                          nillable: true
+                          localName: getEsrClaimImageByNumber
+                          bodyType:
+                            $type: ComplexType
+                            attributes:
+                            - ns: ""
+                              name: type
+                              fixed: object
+                              contentType:
+                                $type: StringType
+                                _ref: 1
+                              required: true
+                            name: getEsrClaimImageByNumberType
+                            compositor: true
+                            compositorObj:
+                              $type: AllCompositor
+                              types:
+                              - $type: ElementType
+                                minOccurs: 0
+                                nillable: true
+                                localName: claimsPolicy
+                                bodyType:
+                                  $type: ComplexType
+                                  attributes:
+                                  - ns: ""
+                                    name: type
+                                    fixed: object
+                                    contentType:
+                                      $type: StringType
+                                      _ref: 1
+                                    required: true
+                                  name: claimsPolicyType
+                                  compositor: true
+                                  compositorObj:
+                                    $type: AllCompositor
+                                    types:
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: brandCd
+                                      bodyType:
+                                        $type: ComplexType
+                                        _id: 2
+                                        attributes:
+                                        - ns: ""
+                                          name: type
+                                          fixed: string
+                                          contentType:
+                                            $type: StringType
+                                            _ref: 1
+                                        isAbstract: true
+                                        content: true
+                                        contentObj:
+                                          $type: StringType
+                                          _ref: 1
+                                        namespace: urn:parasoft:json
+                                        name: String
+                              - $type: ElementType
+                                minOccurs: 0
+                                nillable: true
+                                localName: reportingParty
+                                bodyType:
+                                  $type: ComplexType
+                                  attributes:
+                                  - ns: ""
+                                    name: type
+                                    fixed: object
+                                    contentType:
+                                      $type: StringType
+                                      _ref: 1
+                                    required: true
+                                  name: reportingPartyType
+                                  compositor: true
+                                  compositorObj:
+                                    $type: AllCompositor
+                                    types:
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: reportingPartyContactDetails
+                                      bodyType:
+                                        $type: ComplexType
+                                        attributes:
+                                        - ns: ""
+                                          name: type
+                                          fixed: array
+                                          contentType:
+                                            $type: StringType
+                                            _ref: 1
+                                          required: true
+                                        name: reportingPartyContactDetailsType
+                                        compositor: true
+                                        compositorObj:
+                                          $type: SequenceCompositor
+                                          types:
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            maxOccurs: -1
+                                            nillable: true
+                                            localName: item
+                                            bodyType:
+                                              $type: ComplexType
+                                              attributes:
+                                              - ns: ""
+                                                name: type
+                                                fixed: object
+                                                contentType:
+                                                  $type: StringType
+                                                  _ref: 1
+                                                required: true
+                                              name: reportingPartyContactDetailsItemType
+                                              compositor: true
+                                              compositorObj:
+                                                $type: AllCompositor
+                                                types:
+                                                - $type: ElementType
+                                                  minOccurs: 0
+                                                  nillable: true
+                                                  localName: contactMethodCd
+                                                  bodyType:
+                                                    $type: ComplexType
+                                                    _ref: 2
+                                                - $type: ElementType
+                                                  minOccurs: 0
+                                                  nillable: true
+                                                  localName: phoneNumber
+                                                  bodyType:
+                                                    $type: ComplexType
+                                                    _ref: 2
+                                                - $type: ElementType
+                                                  minOccurs: 0
+                                                  nillable: true
+                                                  localName: phoneTypeCd
+                                                  bodyType:
+                                                    $type: ComplexType
+                                                    _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: reportingPartyAddressContact
+                                      bodyType:
+                                        $type: ComplexType
+                                        attributes:
+                                        - ns: ""
+                                          name: type
+                                          fixed: object
+                                          contentType:
+                                            $type: StringType
+                                            _ref: 1
+                                          required: true
+                                        name: reportingPartyAddressContactType
+                                        compositor: true
+                                        compositorObj:
+                                          $type: AllCompositor
+                                          types:
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: addressLine1
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: addressLine2
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: addressTypeCd
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: city
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: countryCd
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: county
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: displayValue
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: houseName
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: houseNumber
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: postalCode
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            defaultValue: 0
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: seqNo
+                                            bodyType:
+                                              $type: ComplexType
+                                              attributes:
+                                              - ns: ""
+                                                name: type
+                                                fixed: number
+                                                contentType:
+                                                  $type: StringType
+                                                  _ref: 1
+                                                required: true
+                                              isAbstract: true
+                                              content: true
+                                              contentObj:
+                                                $type: StringType
+                                                _ref: 1
+                                              namespace: urn:parasoft:json
+                                              name: Number
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: streetName
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                          - $type: ElementType
+                                            minOccurs: 0
+                                            nillable: true
+                                            localName: subPremises
+                                            bodyType:
+                                              $type: ComplexType
+                                              _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: firstName
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: lastName
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: middleName
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: nameTypeCd
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: relationShipToInsuredCd
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: reportingPartyType
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: lossDt
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+                                    - $type: ElementType
+                                      minOccurs: 0
+                                      nillable: true
+                                      localName: reportedDt
+                                      bodyType:
+                                        $type: ComplexType
+                                        _ref: 2
+            replacedColumn: ""
+            values:
+            - $type: ComplexValue
+              replacedColumn: ""
+              attributes:
+              - replacedColumn: ""
+                value:
+                  $type: StringValue
+                  replacedColumn: ""
+                  value: object
+                useValue: true
+              compositorValue: true
+              compositorValueObj:
+                replacedColumn: ""
+                values:
+                  $type: CompositorValueSetCollectionSet
+                  set:
+                  - $type: CompositorValueSet
+                    values:
+                    - $type: ElementValue
+                      replacedColumn: ""
+                      mode: 3
+                      columnName: data
+                      values:
+                      - $type: ComplexValue
+                        replacedColumn: ""
+                        allowArrayExclude: true
+                        attributes:
+                        - replacedColumn: ""
+                          value:
+                            $type: StringValue
+                            replacedColumn: ""
+                            value: object
+                          useValue: true
+                        compositorValue: true
+                        compositorValueObj:
+                          replacedColumn: ""
+                          values:
+                            $type: CompositorValueSetCollectionSet
+                            set:
+                            - $type: CompositorValueSet
+                              values:
+                              - $type: ElementValue
+                                replacedColumn: ""
+                                mode: 3
+                                columnName: getEsrClaimImageByNumber
+                                values:
+                                - $type: ComplexValue
+                                  replacedColumn: ""
+                                  allowArrayExclude: true
+                                  attributes:
+                                  - replacedColumn: ""
+                                    value:
+                                      $type: StringValue
+                                      replacedColumn: ""
+                                      value: object
+                                    useValue: true
+                                  compositorValue: true
+                                  compositorValueObj:
+                                    replacedColumn: ""
+                                    values:
+                                      $type: CompositorValueSetCollectionSet
+                                      set:
+                                      - $type: CompositorValueSet
+                                        values:
+                                        - $type: ElementValue
+                                          replacedColumn: ""
+                                          mode: 3
+                                          columnName: claimsPolicy
+                                          values:
+                                          - $type: ComplexValue
+                                            replacedColumn: ""
+                                            allowArrayExclude: true
+                                            attributes:
+                                            - replacedColumn: ""
+                                              value:
+                                                $type: StringValue
+                                                replacedColumn: ""
+                                                value: object
+                                              useValue: true
+                                            compositorValue: true
+                                            compositorValueObj:
+                                              replacedColumn: ""
+                                              values:
+                                                $type: CompositorValueSetCollectionSet
+                                                set:
+                                                - $type: CompositorValueSet
+                                                  values:
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: brandCd
+                                                        value: ""
+                                        - $type: ElementValue
+                                          replacedColumn: ""
+                                          mode: 3
+                                          columnName: reportingParty
+                                          values:
+                                          - $type: ComplexValue
+                                            replacedColumn: ""
+                                            allowArrayExclude: true
+                                            attributes:
+                                            - replacedColumn: ""
+                                              value:
+                                                $type: StringValue
+                                                replacedColumn: ""
+                                                value: object
+                                              useValue: true
+                                            compositorValue: true
+                                            compositorValueObj:
+                                              replacedColumn: ""
+                                              values:
+                                                $type: CompositorValueSetCollectionSet
+                                                set:
+                                                - $type: CompositorValueSet
+                                                  values:
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    mode: 3
+                                                    columnName: reportingPartyContactDetails
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: array
+                                                        useValue: true
+                                                      compositorValue: true
+                                                      compositorValueObj:
+                                                        replacedColumn: ""
+                                                        values:
+                                                          $type: CompositorValueSetCollectionSet
+                                                          set:
+                                                          - $type: CompositorValueSet
+                                                            values:
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              mode: 3
+                                                              columnName: reportingPartyContactDetailsItemType
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: object
+                                                                  useValue: true
+                                                                compositorValue: true
+                                                                compositorValueObj:
+                                                                  replacedColumn: ""
+                                                                  values:
+                                                                    $type: CompositorValueSetCollectionSet
+                                                                    set:
+                                                                    - $type: CompositorValueSet
+                                                                      values:
+                                                                      - $type: ElementValue
+                                                                        replacedColumn: ""
+                                                                        values:
+                                                                        - $type: ComplexValue
+                                                                          replacedColumn: ""
+                                                                          allowArrayExclude: true
+                                                                          attributes:
+                                                                          - replacedColumn: ""
+                                                                            value:
+                                                                              $type: StringValue
+                                                                              replacedColumn: ""
+                                                                              value: string
+                                                                            useValue: true
+                                                                          contentValue: true
+                                                                          contentValueObj:
+                                                                            $type: StringValue
+                                                                            replacedColumn: ""
+                                                                            mode: 3
+                                                                            columnName: contactMethodCd
+                                                                            value: ""
+                                                                      - $type: ElementValue
+                                                                        replacedColumn: ""
+                                                                        values:
+                                                                        - $type: ComplexValue
+                                                                          replacedColumn: ""
+                                                                          allowArrayExclude: true
+                                                                          attributes:
+                                                                          - replacedColumn: ""
+                                                                            value:
+                                                                              $type: StringValue
+                                                                              replacedColumn: ""
+                                                                              value: string
+                                                                            useValue: true
+                                                                          contentValue: true
+                                                                          contentValueObj:
+                                                                            $type: StringValue
+                                                                            replacedColumn: ""
+                                                                            mode: 3
+                                                                            columnName: phoneNumber
+                                                                            value: ""
+                                                                      - $type: ElementValue
+                                                                        replacedColumn: ""
+                                                                        values:
+                                                                        - $type: ComplexValue
+                                                                          replacedColumn: ""
+                                                                          allowArrayExclude: true
+                                                                          attributes:
+                                                                          - replacedColumn: ""
+                                                                            value:
+                                                                              $type: StringValue
+                                                                              replacedColumn: ""
+                                                                              value: string
+                                                                            useValue: true
+                                                                          contentValue: true
+                                                                          contentValueObj:
+                                                                            $type: StringValue
+                                                                            replacedColumn: ""
+                                                                            mode: 3
+                                                                            columnName: phoneTypeCd
+                                                                            value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    mode: 3
+                                                    columnName: reportingPartyAddressContact
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: object
+                                                        useValue: true
+                                                      compositorValue: true
+                                                      compositorValueObj:
+                                                        replacedColumn: ""
+                                                        values:
+                                                          $type: CompositorValueSetCollectionSet
+                                                          set:
+                                                          - $type: CompositorValueSet
+                                                            values:
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: addressLine1
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: addressLine2
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: addressTypeCd
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: city
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: countryCd
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: county
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: displayValue
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: houseName
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: houseNumber
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: postalCode
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: number
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: seqNo
+                                                                  value: 0
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: streetName
+                                                                  value: ""
+                                                            - $type: ElementValue
+                                                              replacedColumn: ""
+                                                              values:
+                                                              - $type: ComplexValue
+                                                                replacedColumn: ""
+                                                                allowArrayExclude: true
+                                                                attributes:
+                                                                - replacedColumn: ""
+                                                                  value:
+                                                                    $type: StringValue
+                                                                    replacedColumn: ""
+                                                                    value: string
+                                                                  useValue: true
+                                                                contentValue: true
+                                                                contentValueObj:
+                                                                  $type: StringValue
+                                                                  replacedColumn: ""
+                                                                  mode: 3
+                                                                  columnName: subPremises
+                                                                  value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: firstName
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: lastName
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: middleName
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: nameTypeCd
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: relationShipToInsuredCd
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: reportingPartyType
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: lossDtDataGenerator
+                                                        value: ""
+                                                  - $type: ElementValue
+                                                    replacedColumn: ""
+                                                    values:
+                                                    - $type: ComplexValue
+                                                      replacedColumn: ""
+                                                      allowArrayExclude: true
+                                                      attributes:
+                                                      - replacedColumn: ""
+                                                        value:
+                                                          $type: StringValue
+                                                          replacedColumn: ""
+                                                          value: string
+                                                        useValue: true
+                                                      contentValue: true
+                                                      contentValueObj:
+                                                        $type: StringValue
+                                                        replacedColumn: ""
+                                                        mode: 3
+                                                        columnName: reportedDt
+                                                        value: ""
+          elementTypeName: root
+        jsonBuilder:
+          hasValue: true
+          value:
+            $type: JSONObjectValue
+            nameIsNull: true
+      customCorrelationCondition:
+        $type: UserMethodCorrelationCondition
+        enableCorrelation: false
+      correlationConditionSet:
+        conditions:
+        - false
+        - $type: HttpMethodsCorrelationCondition
+          enableCorrelation: false
+          matchList: ""
+        - false
+        - $type: UrlPathCorrelationCondition
+          enableCorrelation: false
+        - false
+        - $type: UrlParamCorrelationCondition
+          enableCorrelation: false
+        - false
+        - $type: HeaderCorrelationCondition
+          enableCorrelation: false
+        - false
+        - $type: XMLMessageCorrelationCondition
+          xPathExpressions:
+          - "string(/GraphQL/GraphQLOperationName[1])=\"getEsrClaimImageByNumber\""
+      serviceOptions:
+        requestURLTemplate:
+          string: /enrichment/graphqlVA
+        failoverOptions:
+          bool: true
+        responseHeaderTemplate:
+          template: ""
+        requestHeaderTemplate:
+          response: false
+          template: ""
+        requestMessageTemplate:
+          response: false
+          template: |-
+            <?xml version="1.0" encoding="UTF-8"?>
+            <GraphQL>
+             <GraphQLQuery>
+              <Query name="">
+               <SelectionSet>
+                <getEsrClaimImageByNumber>
+                 <Arguments>
+                  <claimNumber type="String">ESR1234567</claimNumber>
+                 </Arguments>
+                 <SelectionSet>
+                  <claimsPolicy>
+                   <SelectionSet>
+                    <brandCd/>
+                   </SelectionSet>
+                  </claimsPolicy>
+                  <reportingParty>
+                   <SelectionSet>
+                    <reportingPartyContactDetails>
+                     <SelectionSet>
+                      <contactMethodCd/>
+                      <phoneNumber/>
+                      <phoneTypeCd/>
+                     </SelectionSet>
+                    </reportingPartyContactDetails>
+                    <reportingPartyAddressContact>
+                     <SelectionSet>
+                      <addressLine1/>
+                      <addressLine2/>
+                      <addressTypeCd/>
+                      <city/>
+                      <countryCd/>
+                      <county/>
+                      <displayValue/>
+                      <houseName/>
+                      <houseNumber/>
+                      <postalCode/>
+                      <seqNo/>
+                      <streetName/>
+                      <subPremises/>
+                     </SelectionSet>
+                    </reportingPartyAddressContact>
+                    <firstName/>
+                    <lastName/>
+                    <middleName/>
+                    <nameTypeCd/>
+                    <relationShipToInsuredCd/>
+                    <reportingPartyType/>
+                    <lossDt/>
+                    <reportedDt/>
+                   </SelectionSet>
+                  </reportingParty>
+                 </SelectionSet>
+                </getEsrClaimImageByNumber>
+               </SelectionSet>
+              </Query>
+             </GraphQLQuery>
+             <GraphQLOperationName>getEsrClaimImageByNumber</GraphQLOperationName>
+            </GraphQL>
+        responseMessageTemplate:
+          template: ""
+        stubHeaderProperties:
+          headers:
+          - $type: StubHTTPHeader
+            headers:
+              properties:
+              - name: server
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: istio-envoy
+              - name: x-envoy-upstream-service-time
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: 1025
+              - name: expires
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: 0
+              - name: vary
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: "Origin,Access-Control-Request-Method,Access-Control-Request-Headers"
+              - name: x-frame-options
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: deny
+              - name: strict-transport-security
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: max-age=31536000 ; includeSubDomains
+              - name: pragma
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: no-cache
+              - name: x-xss-protection
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: 1; mode=block
+              - name: x-content-type-options
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: nosniff
+              - name: content-type
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: appliaction/json
+              - name: cache-control
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+                    value: "no-cache, no-store, max-age=0, must-revalidate"
+          - $type: StubJMSHeader
+          - $type: StubMQHeader
+            mqrfh2fields:
+              version:
+                name: Version
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              encoding:
+                name: Encoding
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              codedCharSetId:
+                name: CodedCharSetId
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              format:
+                name: Format
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              flags:
+                name: Flags
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              nameValueCodedCharSetId:
+                name: NameValueCodedCharSetId
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+            mcd:
+              msd:
+                name: Message Service Domain
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              set:
+                name: Message Set
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              type:
+                name: Message Type
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              fmt:
+                name: Output Format
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+            psc:
+              subIdentity:
+                name: SubIdentity
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              qName:
+                name: QName
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              qMgrName:
+                name: QMgrName
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              subPoint:
+                name: SubPoint
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              filter:
+                name: Filter
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              subName:
+                name: SubName
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              subUserData:
+                name: SubUserData
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+            jms:
+              destination:
+                name: Destination
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              replyTo:
+                name: Reply To
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              timestamp:
+                name: Timestamp
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              expiration:
+                name: Expiration
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              correlationId:
+                name: Correlation Id
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              priority:
+                name: Priority
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+              deliveryMode:
+                name: Delivery Mode
+                value:
+                  fixedValue:
+                    $type: StringTestValue
+        msgPattern:
+          bool: true
+        returnStatusOptions:
+          returnStatus:
+            name: ""
+            value:
+              fixedValue:
+                $type: StringTestValue
+                value: 500
+        timeOptions:
+          thinkTime:
+            name: ""
+            value:
+              values:
+              - $type: ScriptedValue
+              fixedValue:
+                $type: StringTestValue
+                value: 0

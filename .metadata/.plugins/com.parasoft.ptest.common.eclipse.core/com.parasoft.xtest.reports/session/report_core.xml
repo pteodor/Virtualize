@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><ResultsSession buildId="Default Project-2025-10-30" climode="false" endTime="2025-10-30T22:42:25+01:00" execEnv="win32_x86_64" hasViols="false" id="1760843782283" lang="pl_PL" machine="alchemist" project="Default Project" tag="Example Configuration" time="2025-10-30T22:42:25+01:00" toolDispName="SOAtest" toolId="soatest" toolName="SOAtest" toolVer="2025.2.0.202507162000" user="pteodor">
+   <TestParameters cmdLn="SOAtest: -config soatest.user://Example Configuration "/>
+   <TestConfig machine="alchemist" name="Example Configuration" pseudoUrl="soatest.user://Example Configuration" user="pteodor"/>
+   <Authors>
+      <Author id="dev1" name="pteodor"/>
+   </Authors>
+   <Analyzers>
+      <Analyzer id="com.parasoft.soavirt.desktop.functional.analyzer" name="Parasoft Functional Tests Analyzer" ver="10.7.3.202507162000"/>
+   </Analyzers>
+   <VersionInfos>
+      <StorageInfo ownerId="" resultId="ISetupResult" ver="1" ver10x="1"/>
+      <StorageInfo ownerId="" resultId="IExecutionViolation" ver="1" ver10x="1"/>
+      <StorageInfo ownerId="com.parasoft.xtest.checkers.api.standards" resultId="IDupCodeViolation" ver="2" ver10x="1"/>
+      <StorageInfo ownerId="com.parasoft.xtest.checkers.api.standards" resultId="IFlowAnalysisViolation" ver="2" ver10x="1"/>
+      <StorageInfo ownerId="" resultId="IFunctionalViolation" ver="1" ver10x="1"/>
+      <StorageInfo ownerId="" resultId="IChangeImpactViolation" ver="1" ver10x="1"/>
+      <StorageInfo ownerId="com.parasoft.xtest.checkers.api.standards" resultId="ICodingStandardsViolation" ver="2" ver10x="1"/>
+      <StorageInfo ownerId="" resultId="IUnitTestViolation" ver="1" ver10x="1"/>
+   </VersionInfos>
+   <Scope>
+      <Repositories/>
+      <Locations>
+         <Loc hash="-731196356" locRef="1" projId="TestAssets" projPath="/TestAssets" project="TestAssets" resProjPath="lookup/lookups-app/lookups/LookupsArray.tst" uri="file:/C:/home/workspaces/SOAVirt/2025.2/EsurePoC/TestAssets/lookup/lookups-app/lookups/LookupsArray.tst"/>
+         <Loc hash="0" locRef="2" projId="TestAssets" projPath="/TestAssets" project="TestAssets" resProjPath="lookup/lookups-app/lookups" uri="file:/C:/home/workspaces/SOAVirt/2025.2/EsurePoC/TestAssets/lookup/lookups-app/lookups/"/>
+      </Locations>
+   </Scope>
+   <mergePnt id="setupProblems"/>
+   <Exec ownerId="com.parasoft.xtest.checkers.api.execution" time="0:00:00">
+      <mergePnt id="urlAssocs"/>
+      <mergePnt id="historyExecution"/>
+      <Categories>
+         <CategoryGroup authTot="0;" authUrg="0;" desc="Functional Test Problems" id="GROUP.FUNC.FAIL" label="Fix Functional Test Problems" name="Functional Test Problems" total="0">
+            <Category authTot="0;" authUrg="0;" id="FUNC.FAIL" name="Functional Failures" short="functional failure" total="0"/>
+            <Category authTot="0;" authUrg="0;" id="XML.VALID.ERROR" name="XML Validation Errors" short="XML validation error" total="0"/>
+            <Category authTot="0;" authUrg="0;" id="MISC.ERR" name="Miscellaneous Errors" short="miscellaneous error" total="0"/>
+         </CategoryGroup>
+         <CategoryGroup authTot="0;" authUrg="0;" desc="Change Impact" id="GROUP.CHNG.IMP" label="Review Change Impact" name="Change Impact" total="0">
+            <Category authTot="0;" authUrg="0;" id="CHNG.IMP" name="Change Impact" short="change impact" total="0"/>
+         </CategoryGroup>
+      </Categories>
+      <Projects>
+         <Project err="0" fail="0" id="TestAssets" name="TestAssets" pass="1" total="1">
+            <CategoryGroupStats id="GROUP.FUNC.FAIL" total="0"/>
+            <CategoryGroupStats id="GROUP.CHNG.IMP" total="0"/>
+         </Project>
+      </Projects>
+      <mergePnt id="apiCoverage"/>
+      <mergePnt id="trafficDetails"/>
+      <mergePnt id="environment"/>
+      <FuncAPISecurity pentest="false">
+         <mergePnt id="securityCategories"/>
+         <mergePnt id="securityAttacks"/>
+      </FuncAPISecurity>
+      <Axe scan="false">
+         <mergePnt id="axeRules"/>
+      </Axe>
+      <mergePnt id="execViolations"/>
+      <mergePnt id="executedTestsDetails"/>
+      <mergePnt id="funcTestDetails"/>
+   </Exec>
+   <Statistics>
+      <mergePnt id="historyStatistics"/>
+   </Statistics>
+</ResultsSession>

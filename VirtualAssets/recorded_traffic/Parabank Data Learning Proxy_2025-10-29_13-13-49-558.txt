@@ -1,0 +1,37 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=0y1umexpqWqdrPPRZouG07Lkcso6bTgE1b
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--0y1umexpqWqdrPPRZouG07Lkcso6bTgE1b
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: localhost:18080
+Secure: false
+Source-Address: 127.0.0.1:63643
+Timestamp: 1761740029552
+
+GET /local/accounts/13122 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+connection: keep-alive
+
+
+--0y1umexpqWqdrPPRZouG07Lkcso6bTgE1b
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:63643
+Secure: false
+Source-Address: localhost:18080
+Timestamp: 1761740029557
+
+HTTP/1.1 200 
+Date: Wed, 29 Oct 2025 12:13:49 GMT
+Content-Type: application/json
+Content-Length: 67
+Transfer-Encoding: chunked
+Keep-Alive: timeout=20
+Connection: keep-alive
+
+{"id":13122,"customerId":12212,"type":"CHECKING","balance":1100.00}
+--0y1umexpqWqdrPPRZouG07Lkcso6bTgE1b--

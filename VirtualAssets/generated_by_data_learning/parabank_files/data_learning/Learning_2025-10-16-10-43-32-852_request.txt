@@ -1,0 +1,11 @@
+--tMdZ7j8ZpD0tNZ3z0eBDMk4vWi0K4bIrwfO9n
+Content-Type: text/plain; charset=UTF-8
+Secure: false
+
+GET /accounts/12456 HTTP/1.1
+accept: application/json
+cache-control: no-cache
+pragma: no-cache
+user-agent: Java/17.0.7
+connection: keep-alive
+

@@ -1,0 +1,58 @@
+---
+parasoftVersion: 2025.2.0
+productVersion: 10.7.3
+schemaVersion: 3
+suite:
+  $type: TestSuite
+  name: Action Suite
+  hasEnvironmentConfig: true
+  lastModifiedBy: pteodor
+  tests:
+  - $type: ToolTest
+    name: Data Learning Tool
+    testID: 1
+    tool:
+      $type: CustomTool
+      iconName: DefaultTool
+      name: Data Learning Tool
+      config:
+        $type: CustomToolConfiguration
+        ConfigClassName: com.parasoft.soavirt.tool.datalearningtool.DataLearningTool
+        values:
+          customValueMap:
+          - character_encoding
+          - $type: MultiValueCustomValue
+          - data_reuse
+          - $type: MultiValueCustomValue
+          - dr_host
+          - $type: MultiValueCustomValue
+          - dr_name
+          - $type: MultiValueCustomValue
+          - dr_password
+          - $type: MultiValueCustomValue
+          - dr_port
+          - $type: MultiValueCustomValue
+          - dr_username
+          - $type: MultiValueCustomValue
+          - filename_pattern
+          - $type: MultiValueCustomValue
+          - host
+          - $type: MultiValueCustomValue
+          - local_dir
+          - $type: MultiValueCustomValue
+          - log_level
+          - $type: MultiValueCustomValue
+          - password
+          - $type: MultiValueCustomValue
+          - port
+          - $type: MultiValueCustomValue
+          - remote_server
+          - $type: MultiValueCustomValue
+          - server_dir
+          - $type: MultiValueCustomValue
+          - template_file
+          - $type: MultiValueCustomValue
+          - username
+          - $type: MultiValueCustomValue
+        className: com.parasoft.soavirt.tool.datalearningtool.DataLearningTool
+        name: Data Learning Tool

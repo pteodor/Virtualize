@@ -1,0 +1,91 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=zplB7sgOfPzkAAYFgN8dIvSkwRTGKev
+Traffic-Format-Version: 1
+Protocol-Id: http-v1
+
+--zplB7sgOfPzkAAYFgN8dIvSkwRTGKev
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:38002
+Secure: false
+Source-Address: 127.0.0.1:62604
+Timestamp: 1761860364274
+
+POST /enrichment/graphql HTTP/1.1
+content-type: application/json; charset=UTF-8
+content-length: 174
+
+{"query":"{\n  getUserDetails(userId: \"USER123\") {\n    firstName\n    lastName\n    phoneNumber\n    phoneExtension\n    email\n  }\n}\n","variables":{"userId":"USER123"}}
+--zplB7sgOfPzkAAYFgN8dIvSkwRTGKev
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:62604
+Secure: false
+Source-Address: 127.0.0.1:38002
+Timestamp: 1761860374379
+
+HTTP/1.1 404 
+vary: Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+content-type: application/json
+x-envoy-upstream-service-time: 90
+server: istio-envoy
+is-virtual-response: yes
+Content-Length: 565
+
+<Error>
+<Reason>Failed to respond to incoming message using data source row correlation</Reason>
+<Details>Values in incoming message did not match values in the data source &quot;getUserDetails&quot;</Details>
+<Information>com.parasoft.data.repository.RepositoryException: Error: Unable to connect to repository EnrichmentGraphQl on parasoft-datarepo-poc.escloud.co.uk</Information>
+<Values>
+<Value DataSourceColumnName="userLogin"><XPath path="/GraphQL/GraphQLQuery/Query/SelectionSet/getUserDetails/Arguments/userLogin/text()"></XPath>
+</Value>
+</Values>
+</Error>
+--zplB7sgOfPzkAAYFgN8dIvSkwRTGKev
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:38002
+Secure: false
+Source-Address: 127.0.0.1:62604
+Timestamp: 1761860374422
+
+POST /enrichment/graphql HTTP/1.1
+content-type: application/json; charset=UTF-8
+content-length: 725
+
+{"query":"{\n  getEsrClaimImageByNumber(claimNumber: \"ESR123456\") {\n    claimsPolicy {\n      brandCd\n    }\n    reportingParty {\n      reportingPartyContactDetails {\n        contactMethodCd\n        phoneNumber\n        phoneTypeCd\n      }\n      reportingPartyAddressContact {\n        addressLine1\n        addressLine2\n        addressTypeCd\n        city\n        countryCd\n        county\n        displayValue\n        houseName\n        houseNumber\n        postalCode\n        seqNo\n        streetName\n        subPremises\n      }\n      firstName\n      lastName\n      middleName\n      nameTypeCd\n      relationShipToInsuredCd\n      reportingPartyType\n      lossDt\n      reportedDt\n    }\n  }\n}\n"}
+--zplB7sgOfPzkAAYFgN8dIvSkwRTGKev
+Content-Type: text/plain; charset=UTF-8
+Dest-Address: 127.0.0.1:62604
+Secure: false
+Source-Address: 127.0.0.1:38002
+Timestamp: 1761860374449
+
+HTTP/1.1 404 
+vary: Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+x-frame-options: DENY
+content-type: application/json
+x-envoy-upstream-service-time: 575
+server: istio-envoy
+is-virtual-response: yes
+Content-Length: 425
+
+<Error>
+<Reason>Failed to respond to incoming message using data source row correlation</Reason>
+<Details>Values in incoming message did not match values in the data source &quot;getEsrClaimImageByNumber&quot;</Details>
+<Values>
+<Value DataSourceColumnName="claimNumber"><XPath path="/GraphQL/GraphQLQuery/Query/SelectionSet/getEsrClaimImageByNumber/Arguments/claimNumber/text()">ESR123456</XPath>
+</Value>
+</Values>
+</Error>
+--zplB7sgOfPzkAAYFgN8dIvSkwRTGKev--

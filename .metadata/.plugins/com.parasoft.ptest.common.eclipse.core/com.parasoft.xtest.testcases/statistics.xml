@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<TestsRun>
+   <Project err="0" fail="0" name="ProvisioningAssets" skip="0" success="0" total="0"/>
+   <Project err="0" fail="1" name="TestAssets" skip="0" success="0" total="1">
+      <TestCase fail="true" id="wk:///TestAssets/enrichment-api-test-asset.tst#0000000000#0000000001"/>
+   </Project>
+   <Project err="0" fail="0" name="VirtualAssets" skip="0" success="0" total="2"/>
+</TestsRun>

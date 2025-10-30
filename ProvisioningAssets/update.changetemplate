@@ -1,0 +1,3302 @@
+---
+parasoftVersion: 2025.2.0
+productVersion: 10.7.3
+schemaVersion: 8
+changeTemplate:
+  template:
+    $type: ChangeTemplate
+    operationType:
+      id: 1
+    descriptorType:
+      id: 6
+    name: update
+    serviceName: file:///C:/home/opportunities/Esure/parabank_swagger/swagger_v2.yaml
+    fromVersion:
+      $type: ServiceVersion
+      descriptor:
+        $type: StandardServiceDescriptor
+        location: file:///C:/home/opportunities/Esure/parabank_swagger/swagger.yaml
+      name: Old Version
+      operationModel:
+        $type: OperationModel
+        builder:
+          $type: SoapOperationModelCreator_SoapOperationModelDataModelBuilder
+        operations:
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    name: /components/schemas/Account
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: id
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: customerId
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: type
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: enum
+                            fixed: enum
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: EnumType
+                            values:
+                            - '"CHECKING"'
+                            - '"SAVINGS"'
+                            - '"LOAN"'
+                            baseType: anonymous
+                          name: /components/schemas/Account/properties/type
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: balance
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DecimalType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                          values:
+                          - $type: ComplexValue
+                            replacedColumn: ""
+                            allowArrayExclude: true
+                            attributes:
+                            - replacedColumn: ""
+                              value:
+                                $type: StringValue
+                                replacedColumn: ""
+                                value: number
+                              useValue: true
+                            contentValue: true
+                            contentValueObj:
+                              $type: DecimalValue
+                              replacedColumn: ""
+                              value: 955
+                            compositorValue: true
+                            compositorValueObj:
+                              replacedColumn: ""
+                              values:
+                                $type: CompositorValueSetCollectionSet
+                                set:
+                                - $type: CompositorValueSet
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}"
+            responseMode: true
+            methodName: "/accounts/{accountId} (GET) - 200"
+            soapAction: "/accounts/{accountId}"
+    toVersion:
+      $type: ServiceVersion
+      descriptor:
+        $type: StandardServiceDescriptor
+        location: file:///C:/home/opportunities/Esure/parabank_swagger/swagger_v2.yaml
+      name: Current Version
+      operationModel:
+        $type: OperationModel
+        builder:
+          $type: SoapOperationModelCreator_SoapOperationModelDataModelBuilder
+        operations:
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/Account
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: id
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: customerId
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: type
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: enum
+                            fixed: enum
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: EnumType
+                            values:
+                            - '"CHECKING"'
+                            - '"SAVINGS"'
+                            - '"LOAN"'
+                            baseType: anonymous
+                          namespace: ""
+                          name: /components/schemas/Account/properties/type
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: amount
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DecimalType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}"
+            responseMode: true
+            methodName: "/accounts/{accountId} (GET) - 200"
+            soapAction: "/accounts/{accountId}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: array
+                      fixed: array
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: anonymous
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        maxOccurs: -1
+                        localName: item
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: object
+                            fixed: object
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          namespace: ""
+                          name: /components/schemas/Transaction
+                          compositor: true
+                          compositorObj:
+                            $type: AllCompositor
+                            types:
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: id
+                              bodyType:
+                                $type: ComplexType
+                                _id: 2
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: IntegerType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: accountId
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: type
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: enum
+                                  fixed: enum
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: EnumType
+                                  values:
+                                  - '"Credit"'
+                                  - '"Debit"'
+                                  baseType: anonymous
+                                namespace: ""
+                                name: /components/schemas/Transaction/properties/type
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: date
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: string
+                                  fixed: string
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: DateTimeType
+                                namespace: urn:parasoft:json
+                                name: string
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: amount
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: DecimalType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: description
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: string
+                                  fixed: string
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: StringType
+                                  _ref: 1
+                                namespace: urn:parasoft:json
+                                name: string
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId}/transactions (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}/transactions"
+            responseMode: true
+            methodName: "/accounts/{accountId}/transactions (GET) - 200"
+            soapAction: "/accounts/{accountId}/transactions"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId}/transactions/amount/{amount} (GET) -\
+              \ 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}/transactions/amount/{amount}"
+            responseMode: true
+            methodName: "/accounts/{accountId}/transactions/amount/{amount} (GET)\
+              \ - 200"
+            soapAction: "/accounts/{accountId}/transactions/amount/{amount}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\
+              \ (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}"
+            responseMode: true
+            methodName: "/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\
+              \ (GET) - 200"
+            soapAction: "/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId}/transactions/month/{month}/type/{type}\
+              \ (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}/transactions/month/{month}/type/{type}"
+            responseMode: true
+            methodName: "/accounts/{accountId}/transactions/month/{month}/type/{type}\
+              \ (GET) - 200"
+            soapAction: "/accounts/{accountId}/transactions/month/{month}/type/{type}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/accounts/{accountId}/transactions/onDate/{onDate} (GET) -\
+              \ 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/accounts/{accountId}/transactions/onDate/{onDate}"
+            responseMode: true
+            methodName: "/accounts/{accountId}/transactions/onDate/{onDate} (GET)\
+              \ - 200"
+            soapAction: "/accounts/{accountId}/transactions/onDate/{onDate}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/BillPayResult
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: payeeName
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: StringType
+                            _ref: 1
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: amount
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DecimalType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: accountId
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: /billpay (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/billpay
+            responseMode: true
+            methodName: /billpay (POST) - 200
+            soapAction: /billpay
+        - $type: SoapOperation
+          soapMethod:
+            beautify: false
+            longName: /cleanDB (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/cleanDB
+            responseMode: true
+            methodName: /cleanDB (POST) - 200
+            soapAction: /cleanDB
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/Account
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: id
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: customerId
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: type
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: enum
+                            fixed: enum
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: EnumType
+                            values:
+                            - '"CHECKING"'
+                            - '"SAVINGS"'
+                            - '"LOAN"'
+                            baseType: anonymous
+                          namespace: ""
+                          name: /components/schemas/Account/properties/type
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: amount
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DecimalType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: /createAccount (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/createAccount
+            responseMode: true
+            methodName: /createAccount (POST) - 200
+            soapAction: /createAccount
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: string
+                      fixed: string
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    content: true
+                    contentObj:
+                      $type: StringType
+                      _ref: 1
+                    namespace: urn:parasoft:json
+                    name: string
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: string
+                    useValue: true
+                  contentValue: true
+                  contentValueObj:
+                    $type: StringValue
+                    replacedColumn: ""
+                    value: ""
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/customers/update/{customerId} (POST) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/customers/update/{customerId}"
+            responseMode: true
+            methodName: "/customers/update/{customerId} (POST) - 200"
+            soapAction: "/customers/update/{customerId}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/Customer
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: id
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: firstName
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: StringType
+                            _ref: 1
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: lastName
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: address
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: object
+                            fixed: object
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          namespace: ""
+                          name: /components/schemas/Address
+                          compositor: true
+                          compositorObj:
+                            $type: AllCompositor
+                            types:
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: street
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: city
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: state
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: zipCode
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: phoneNumber
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: ssn
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/customers/{customerId} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/customers/{customerId}"
+            responseMode: true
+            methodName: "/customers/{customerId} (GET) - 200"
+            soapAction: "/customers/{customerId}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: array
+                      fixed: array
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: anonymous
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        maxOccurs: -1
+                        localName: item
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: object
+                            fixed: object
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          namespace: ""
+                          name: /components/schemas/Account
+                          compositor: true
+                          compositorObj:
+                            $type: AllCompositor
+                            types:
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: id
+                              bodyType:
+                                $type: ComplexType
+                                _id: 2
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: IntegerType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: customerId
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: type
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: enum
+                                  fixed: enum
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: EnumType
+                                  values:
+                                  - '"CHECKING"'
+                                  - '"SAVINGS"'
+                                  - '"LOAN"'
+                                  baseType: anonymous
+                                namespace: ""
+                                name: /components/schemas/Account/properties/type
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: amount
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: DecimalType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/customers/{customerId}/accounts (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/customers/{customerId}/accounts"
+            responseMode: true
+            methodName: "/customers/{customerId}/accounts (GET) - 200"
+            soapAction: "/customers/{customerId}/accounts"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: array
+                      fixed: array
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: anonymous
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        maxOccurs: -1
+                        localName: item
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: object
+                            fixed: object
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          namespace: ""
+                          name: /components/schemas/Position
+                          compositor: true
+                          compositorObj:
+                            $type: AllCompositor
+                            types:
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: positionId
+                              bodyType:
+                                $type: ComplexType
+                                _id: 2
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: IntegerType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: customerId
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: name
+                              bodyType:
+                                $type: ComplexType
+                                _id: 3
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: string
+                                  fixed: string
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: StringType
+                                  _ref: 1
+                                namespace: urn:parasoft:json
+                                name: string
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: symbol
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 3
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: shares
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: purchasePrice
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: DecimalType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/customers/{customerId}/buyPosition (POST) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/customers/{customerId}/buyPosition"
+            responseMode: true
+            methodName: "/customers/{customerId}/buyPosition (POST) - 200"
+            soapAction: "/customers/{customerId}/buyPosition"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/customers/{customerId}/positions (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/customers/{customerId}/positions"
+            responseMode: true
+            methodName: "/customers/{customerId}/positions (GET) - 200"
+            soapAction: "/customers/{customerId}/positions"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/customers/{customerId}/sellPosition (POST) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/customers/{customerId}/sellPosition"
+            responseMode: true
+            methodName: "/customers/{customerId}/sellPosition (POST) - 200"
+            soapAction: "/customers/{customerId}/sellPosition"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: string
+                      fixed: string
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    content: true
+                    contentObj:
+                      $type: StringType
+                      _ref: 1
+                    namespace: urn:parasoft:json
+                    name: string
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: string
+                    useValue: true
+                  contentValue: true
+                  contentValueObj:
+                    $type: StringValue
+                    replacedColumn: ""
+                    value: ""
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+              name: JSON payload (application/json)
+            beautify: false
+            longName: /deposit (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/deposit
+            responseMode: true
+            methodName: /deposit (POST) - 200
+            soapAction: /deposit
+        - $type: SoapOperation
+          soapMethod:
+            beautify: false
+            longName: /initializeDB (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/initializeDB
+            responseMode: true
+            methodName: /initializeDB (POST) - 200
+            soapAction: /initializeDB
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/Customer
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: id
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: firstName
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: StringType
+                            _ref: 1
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: lastName
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: address
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: object
+                            fixed: object
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          namespace: ""
+                          name: /components/schemas/Address
+                          compositor: true
+                          compositorObj:
+                            $type: AllCompositor
+                            types:
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: street
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: city
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: state
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: zipCode
+                              bodyType:
+                                $type: ComplexType
+                                _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: phoneNumber
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: ssn
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/login/{username}/{password} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/login/{username}/{password}"
+            responseMode: true
+            methodName: "/login/{username}/{password} (GET) - 200"
+            soapAction: "/login/{username}/{password}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/Position
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: positionId
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: customerId
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: name
+                        bodyType:
+                          $type: ComplexType
+                          _id: 3
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: StringType
+                            _ref: 1
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: symbol
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 3
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: shares
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: purchasePrice
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DecimalType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/positions/{positionId} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/positions/{positionId}"
+            responseMode: true
+            methodName: "/positions/{positionId} (GET) - 200"
+            soapAction: "/positions/{positionId}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: array
+                      fixed: array
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: anonymous
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        maxOccurs: -1
+                        localName: item
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: object
+                            fixed: object
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          namespace: ""
+                          name: /components/schemas/HistoryPoint
+                          compositor: true
+                          compositorObj:
+                            $type: AllCompositor
+                            types:
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: symbol
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: string
+                                  fixed: string
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: StringType
+                                  _ref: 1
+                                namespace: urn:parasoft:json
+                                name: string
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: date
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: string
+                                  fixed: string
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: DateTimeType
+                                namespace: urn:parasoft:json
+                                name: string
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                            - $type: ElementType
+                              minOccurs: 0
+                              localName: closingPrice
+                              bodyType:
+                                $type: ComplexType
+                                attributes:
+                                - ns: ""
+                                  name: type
+                                  defaultValue: number
+                                  fixed: number
+                                  contentType:
+                                    $type: StringType
+                                    _ref: 1
+                                  required: true
+                                content: true
+                                contentObj:
+                                  $type: DecimalType
+                                namespace: urn:parasoft:json
+                                name: number
+                                compositor: true
+                                compositorObj:
+                                  $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: array
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/positions/{positionId}/{startDate}/{endDate} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/positions/{positionId}/{startDate}/{endDate}"
+            responseMode: true
+            methodName: "/positions/{positionId}/{startDate}/{endDate} (GET) - 200"
+            soapAction: "/positions/{positionId}/{startDate}/{endDate}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/LoanResponse
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: responseDate
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DateTimeType
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        localName: loanProviderName
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: StringType
+                            _ref: 1
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: approved
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: boolean
+                            fixed: boolean
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: BooleanType
+                          namespace: urn:parasoft:json
+                          name: boolean
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: message
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: accountId
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                          values:
+                          - $type: ComplexValue
+                            replacedColumn: ""
+                            attributes:
+                            - replacedColumn: ""
+                              value:
+                                $type: StringValue
+                                replacedColumn: ""
+                                value: string
+                              useValue: true
+                            contentValue: true
+                            contentValueObj:
+                              $type: StringValue
+                              replacedColumn: ""
+                              value: ""
+                            compositorValue: true
+                            compositorValueObj:
+                              replacedColumn: ""
+                              values:
+                                $type: CompositorValueSetCollectionSet
+                                set:
+                                - $type: CompositorValueSet
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: /requestLoan (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/requestLoan
+            responseMode: true
+            methodName: /requestLoan (POST) - 200
+            soapAction: /requestLoan
+        - $type: SoapOperation
+          soapMethod:
+            beautify: false
+            longName: "/setParameter/{name}/{value} (POST) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/setParameter/{name}/{value}"
+            responseMode: true
+            methodName: "/setParameter/{name}/{value} (POST) - 200"
+            soapAction: "/setParameter/{name}/{value}"
+        - $type: SoapOperation
+          soapMethod:
+            beautify: false
+            longName: /shutdownJmsListener (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/shutdownJmsListener
+            responseMode: true
+            methodName: /shutdownJmsListener (POST) - 200
+            soapAction: /shutdownJmsListener
+        - $type: SoapOperation
+          soapMethod:
+            beautify: false
+            longName: /startupJmsListener (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/startupJmsListener
+            responseMode: true
+            methodName: /startupJmsListener (POST) - 200
+            soapAction: /startupJmsListener
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: object
+                      fixed: object
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    namespace: ""
+                    name: /components/schemas/Transaction
+                    compositor: true
+                    compositorObj:
+                      $type: AllCompositor
+                      types:
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: id
+                        bodyType:
+                          $type: ComplexType
+                          _id: 2
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: IntegerType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: accountId
+                        bodyType:
+                          $type: ComplexType
+                          _ref: 2
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: type
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: enum
+                            fixed: enum
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: EnumType
+                            values:
+                            - '"Credit"'
+                            - '"Debit"'
+                            baseType: anonymous
+                          namespace: ""
+                          name: /components/schemas/Transaction/properties/type
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: date
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DateTimeType
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: amount
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: number
+                            fixed: number
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: DecimalType
+                          namespace: urn:parasoft:json
+                          name: number
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                      - $type: ElementType
+                        minOccurs: 0
+                        localName: description
+                        bodyType:
+                          $type: ComplexType
+                          attributes:
+                          - ns: ""
+                            name: type
+                            defaultValue: string
+                            fixed: string
+                            contentType:
+                              $type: StringType
+                              _ref: 1
+                            required: true
+                          content: true
+                          contentObj:
+                            $type: StringType
+                            _ref: 1
+                          namespace: urn:parasoft:json
+                          name: string
+                          compositor: true
+                          compositorObj:
+                            $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: object
+                    useValue: true
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+                        values:
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+                        - $type: ElementValue
+                          replacedColumn: ""
+              name: JSON payload (application/json)
+            beautify: false
+            longName: "/transactions/{transactionId} (GET) - 200"
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: "http://localhost/parabank/services/bank/transactions/{transactionId}"
+            responseMode: true
+            methodName: "/transactions/{transactionId} (GET) - 200"
+            soapAction: "/transactions/{transactionId}"
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                type:
+                  $type: ElementType
+                  localName: root
+                  bodyType:
+                    $type: ComplexType
+                    attributes:
+                    - ns: ""
+                      name: type
+                      defaultValue: string
+                      fixed: string
+                      contentType:
+                        $type: StringType
+                        _id: 1
+                      required: true
+                    content: true
+                    contentObj:
+                      $type: StringType
+                      _ref: 1
+                    namespace: urn:parasoft:json
+                    name: string
+                    compositor: true
+                    compositorObj:
+                      $type: SequenceCompositor
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: string
+                    useValue: true
+                  contentValue: true
+                  contentValueObj:
+                    $type: StringValue
+                    replacedColumn: ""
+                    value: ""
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+              name: JSON payload (application/json)
+            beautify: false
+            longName: /transfer (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/transfer
+            responseMode: true
+            methodName: /transfer (POST) - 200
+            soapAction: /transfer
+        - $type: SoapOperation
+          soapMethod:
+            soapParameters:
+            - value:
+                $type: ElementValue
+                writeType: true
+                hasReference: true
+                qnameAsString: :root
+                replacedColumn: ""
+                values:
+                - $type: ComplexValue
+                  replacedColumn: ""
+                  attributes:
+                  - replacedColumn: ""
+                    value:
+                      $type: StringValue
+                      replacedColumn: ""
+                      value: string
+                    useValue: true
+                  contentValue: true
+                  contentValueObj:
+                    $type: StringValue
+                    replacedColumn: ""
+                    value: ""
+                  compositorValue: true
+                  compositorValueObj:
+                    replacedColumn: ""
+                    values:
+                      $type: CompositorValueSetCollectionSet
+                      set:
+                      - $type: CompositorValueSet
+              name: JSON payload (application/json)
+            beautify: false
+            longName: /withdraw (POST) - 200
+            serviceAddress:
+              $type: SOAPServiceAddress
+              address: http://localhost/parabank/services/bank/withdraw
+            responseMode: true
+            methodName: /withdraw (POST) - 200
+            soapAction: /withdraw
+    mapping:
+      $type: ServiceVersionMapping_SerializerImpl
+      leftOperationModel: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<prestop:service\
+        \ xmi:version=\"2.0\" xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:prestop=\"\
+        urn:parasoft:datamodel:restoperation:1.0\">\r\n  <operation name=\"/accounts/{accountId}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}\" method=\"GET\"/>\r\n</prestop:service>\r\
+        \n"
+      rightOperationModel: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<prestop:service\
+        \ xmi:version=\"2.0\" xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:prestop=\"\
+        urn:parasoft:datamodel:restoperation:1.0\">\r\n  <operation name=\"/accounts/{accountId}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}\" method=\"GET\"/>\r\n  <operation\
+        \ name=\"/accounts/{accountId}/transactions (GET) - 200\" resource=\"/accounts/{accountId}/transactions\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/accounts/{accountId}/transactions/amount/{amount}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/amount/{amount}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/accounts/{accountId}/transactions/month/{month}/type/{type}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/month/{month}/type/{type}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/accounts/{accountId}/transactions/onDate/{onDate}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/onDate/{onDate}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/billpay (POST) - 200\" resource=\"\
+        /billpay\" method=\"POST\"/>\r\n  <operation name=\"/cleanDB (POST) - 200\"\
+        \ resource=\"/cleanDB\" method=\"POST\"/>\r\n  <operation name=\"/createAccount\
+        \ (POST) - 200\" resource=\"/createAccount\" method=\"POST\"/>\r\n  <operation\
+        \ name=\"/customers/update/{customerId} (POST) - 200\" resource=\"/customers/update/{customerId}\"\
+        \ method=\"POST\"/>\r\n  <operation name=\"/customers/{customerId} (GET) -\
+        \ 200\" resource=\"/customers/{customerId}\" method=\"GET\"/>\r\n  <operation\
+        \ name=\"/customers/{customerId}/accounts (GET) - 200\" resource=\"/customers/{customerId}/accounts\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/customers/{customerId}/buyPosition\
+        \ (POST) - 200\" resource=\"/customers/{customerId}/buyPosition\" method=\"\
+        POST\"/>\r\n  <operation name=\"/customers/{customerId}/positions (GET) -\
+        \ 200\" resource=\"/customers/{customerId}/positions\" method=\"GET\"/>\r\n\
+        \  <operation name=\"/customers/{customerId}/sellPosition (POST) - 200\" resource=\"\
+        /customers/{customerId}/sellPosition\" method=\"POST\"/>\r\n  <operation name=\"\
+        /deposit (POST) - 200\" resource=\"/deposit\" method=\"POST\"/>\r\n  <operation\
+        \ name=\"/initializeDB (POST) - 200\" resource=\"/initializeDB\" method=\"\
+        POST\"/>\r\n  <operation name=\"/login/{username}/{password} (GET) - 200\"\
+        \ resource=\"/login/{username}/{password}\" method=\"GET\"/>\r\n  <operation\
+        \ name=\"/positions/{positionId} (GET) - 200\" resource=\"/positions/{positionId}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/positions/{positionId}/{startDate}/{endDate}\
+        \ (GET) - 200\" resource=\"/positions/{positionId}/{startDate}/{endDate}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/requestLoan (POST) - 200\" resource=\"\
+        /requestLoan\" method=\"POST\"/>\r\n  <operation name=\"/setParameter/{name}/{value}\
+        \ (POST) - 200\" resource=\"/setParameter/{name}/{value}\" method=\"POST\"\
+        />\r\n  <operation name=\"/shutdownJmsListener (POST) - 200\" resource=\"\
+        /shutdownJmsListener\" method=\"POST\"/>\r\n  <operation name=\"/startupJmsListener\
+        \ (POST) - 200\" resource=\"/startupJmsListener\" method=\"POST\"/>\r\n  <operation\
+        \ name=\"/transactions/{transactionId} (GET) - 200\" resource=\"/transactions/{transactionId}\"\
+        \ method=\"GET\"/>\r\n  <operation name=\"/transfer (POST) - 200\" resource=\"\
+        /transfer\" method=\"POST\"/>\r\n  <operation name=\"/withdraw (POST) - 200\"\
+        \ resource=\"/withdraw\" method=\"POST\"/>\r\n</prestop:service>\r\n"
+      leftSchemaModels:
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"id\">\r\n           \
+        \ <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"customerId\">\r\n            <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n          </property>\r\n          <property\
+        \ name=\"type\">\r\n            <type xsi:type=\"pjson:enum\" name=\"enum\"\
+        >\r\n              <values name=\"&quot;CHECKING&quot;\"/>\r\n           \
+        \   <values name=\"&quot;SAVINGS&quot;\"/>\r\n              <values name=\"\
+        &quot;LOAN&quot;\"/>\r\n            </type>\r\n          </property>\r\n \
+        \         <property name=\"balance\">\r\n            <type xsi:type=\"pjson:number\"\
+        \ name=\"number\"/>\r\n          </property>\r\n        </properties>\r\n\
+        \      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      rightSchemaModels:
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"id\">\r\n           \
+        \ <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"customerId\">\r\n            <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n          </property>\r\n          <property\
+        \ name=\"type\">\r\n            <type xsi:type=\"pjson:enum\" name=\"enum\"\
+        >\r\n              <values name=\"&quot;CHECKING&quot;\"/>\r\n           \
+        \   <values name=\"&quot;SAVINGS&quot;\"/>\r\n              <values name=\"\
+        &quot;LOAN&quot;\"/>\r\n            </type>\r\n          </property>\r\n \
+        \         <property name=\"amount\">\r\n            <type xsi:type=\"pjson:number\"\
+        \ name=\"number\"/>\r\n          </property>\r\n        </properties>\r\n\
+        \      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}/transactions\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:array\" name=\"array\"\
+        >\r\n        <items name=\"items\">\r\n          <item name=\"item\" maxItems=\"\
+        -1\">\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n\
+        \              <properties name=\"properties\">\r\n                <property\
+        \ name=\"id\">\r\n                  <type xsi:type=\"pjson:integer\" name=\"\
+        int32\"/>\r\n                </property>\r\n                <property name=\"\
+        accountId\">\r\n                  <type xsi:type=\"pjson:integer\" name=\"\
+        int32\"/>\r\n                </property>\r\n                <property name=\"\
+        type\">\r\n                  <type xsi:type=\"pjson:enum\" name=\"enum\">\r\
+        \n                    <values name=\"&quot;Credit&quot;\"/>\r\n          \
+        \          <values name=\"&quot;Debit&quot;\"/>\r\n                  </type>\r\
+        \n                </property>\r\n                <property name=\"date\">\r\
+        \n                  <type xsi:type=\"pjson:string\" name=\"date-time\"/>\r\
+        \n                </property>\r\n                <property name=\"amount\"\
+        >\r\n                  <type xsi:type=\"pjson:number\" name=\"number\"/>\r\
+        \n                </property>\r\n                <property name=\"description\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n              </properties>\r\n         \
+        \   </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\n\
+        \    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}/transactions/amount/{amount}\">\r\n  <group\
+        \ name=\"JSON payload (application/json)\">\r\n    <item xsi:type=\"pjson:property\"\
+        \ name=\"root\" required=\"true\">\r\n      <type xsi:type=\"pjson:array\"\
+        \ name=\"array\">\r\n        <items name=\"items\">\r\n          <item name=\"\
+        item\" maxItems=\"-1\">\r\n            <type xsi:type=\"pjson:object\" name=\"\
+        object\">\r\n              <properties name=\"properties\">\r\n          \
+        \      <property name=\"id\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"accountId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"type\">\r\n                  <type xsi:type=\"pjson:enum\" name=\"\
+        enum\">\r\n                    <values name=\"&quot;Credit&quot;\"/>\r\n \
+        \                   <values name=\"&quot;Debit&quot;\"/>\r\n             \
+        \     </type>\r\n                </property>\r\n                <property\
+        \ name=\"date\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        date-time\"/>\r\n                </property>\r\n                <property\
+        \ name=\"amount\">\r\n                  <type xsi:type=\"pjson:number\" name=\"\
+        number\"/>\r\n                </property>\r\n                <property name=\"\
+        description\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n              </properties>\r\
+        \n            </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\
+        \n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\"\
+        >\r\n  <group name=\"JSON payload (application/json)\">\r\n    <item xsi:type=\"\
+        pjson:property\" name=\"root\" required=\"true\">\r\n      <type xsi:type=\"\
+        pjson:array\" name=\"array\">\r\n        <items name=\"items\">\r\n      \
+        \    <item name=\"item\" maxItems=\"-1\">\r\n            <type xsi:type=\"\
+        pjson:object\" name=\"object\">\r\n              <properties name=\"properties\"\
+        >\r\n                <property name=\"id\">\r\n                  <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n                </property>\r\n      \
+        \          <property name=\"accountId\">\r\n                  <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n                </property>\r\n      \
+        \          <property name=\"type\">\r\n                  <type xsi:type=\"\
+        pjson:enum\" name=\"enum\">\r\n                    <values name=\"&quot;Credit&quot;\"\
+        />\r\n                    <values name=\"&quot;Debit&quot;\"/>\r\n       \
+        \           </type>\r\n                </property>\r\n                <property\
+        \ name=\"date\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        date-time\"/>\r\n                </property>\r\n                <property\
+        \ name=\"amount\">\r\n                  <type xsi:type=\"pjson:number\" name=\"\
+        number\"/>\r\n                </property>\r\n                <property name=\"\
+        description\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n              </properties>\r\
+        \n            </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\
+        \n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}/transactions/month/{month}/type/{type}\">\r\
+        \n  <group name=\"JSON payload (application/json)\">\r\n    <item xsi:type=\"\
+        pjson:property\" name=\"root\" required=\"true\">\r\n      <type xsi:type=\"\
+        pjson:array\" name=\"array\">\r\n        <items name=\"items\">\r\n      \
+        \    <item name=\"item\" maxItems=\"-1\">\r\n            <type xsi:type=\"\
+        pjson:object\" name=\"object\">\r\n              <properties name=\"properties\"\
+        >\r\n                <property name=\"id\">\r\n                  <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n                </property>\r\n      \
+        \          <property name=\"accountId\">\r\n                  <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n                </property>\r\n      \
+        \          <property name=\"type\">\r\n                  <type xsi:type=\"\
+        pjson:enum\" name=\"enum\">\r\n                    <values name=\"&quot;Credit&quot;\"\
+        />\r\n                    <values name=\"&quot;Debit&quot;\"/>\r\n       \
+        \           </type>\r\n                </property>\r\n                <property\
+        \ name=\"date\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        date-time\"/>\r\n                </property>\r\n                <property\
+        \ name=\"amount\">\r\n                  <type xsi:type=\"pjson:number\" name=\"\
+        number\"/>\r\n                </property>\r\n                <property name=\"\
+        description\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n              </properties>\r\
+        \n            </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\
+        \n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/accounts/{accountId}/transactions/onDate/{onDate}\">\r\n  <group\
+        \ name=\"JSON payload (application/json)\">\r\n    <item xsi:type=\"pjson:property\"\
+        \ name=\"root\" required=\"true\">\r\n      <type xsi:type=\"pjson:array\"\
+        \ name=\"array\">\r\n        <items name=\"items\">\r\n          <item name=\"\
+        item\" maxItems=\"-1\">\r\n            <type xsi:type=\"pjson:object\" name=\"\
+        object\">\r\n              <properties name=\"properties\">\r\n          \
+        \      <property name=\"id\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"accountId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"type\">\r\n                  <type xsi:type=\"pjson:enum\" name=\"\
+        enum\">\r\n                    <values name=\"&quot;Credit&quot;\"/>\r\n \
+        \                   <values name=\"&quot;Debit&quot;\"/>\r\n             \
+        \     </type>\r\n                </property>\r\n                <property\
+        \ name=\"date\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        date-time\"/>\r\n                </property>\r\n                <property\
+        \ name=\"amount\">\r\n                  <type xsi:type=\"pjson:number\" name=\"\
+        number\"/>\r\n                </property>\r\n                <property name=\"\
+        description\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n              </properties>\r\
+        \n            </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\
+        \n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/billpay\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"payeeName\">\r\n    \
+        \        <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n          </property>\r\
+        \n          <property name=\"amount\">\r\n            <type xsi:type=\"pjson:number\"\
+        \ name=\"number\"/>\r\n          </property>\r\n          <property name=\"\
+        accountId\">\r\n            <type xsi:type=\"pjson:integer\" name=\"int32\"\
+        />\r\n          </property>\r\n        </properties>\r\n      </type>\r\n\
+        \    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/cleanDB\"/>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/createAccount\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"id\">\r\n           \
+        \ <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"customerId\">\r\n            <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n          </property>\r\n          <property\
+        \ name=\"type\">\r\n            <type xsi:type=\"pjson:enum\" name=\"enum\"\
+        >\r\n              <values name=\"&quot;CHECKING&quot;\"/>\r\n           \
+        \   <values name=\"&quot;SAVINGS&quot;\"/>\r\n              <values name=\"\
+        &quot;LOAN&quot;\"/>\r\n            </type>\r\n          </property>\r\n \
+        \         <property name=\"amount\">\r\n            <type xsi:type=\"pjson:number\"\
+        \ name=\"number\"/>\r\n          </property>\r\n        </properties>\r\n\
+        \      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/customers/update/{customerId}\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/customers/{customerId}\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"id\">\r\n           \
+        \ <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"firstName\">\r\n            <type xsi:type=\"\
+        pjson:string\" name=\"string\"/>\r\n          </property>\r\n          <property\
+        \ name=\"lastName\">\r\n            <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n          </property>\r\n          <property name=\"address\"\
+        >\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n    \
+        \          <properties name=\"properties\">\r\n                <property name=\"\
+        street\">\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n                </property>\r\n                <property name=\"city\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n                <property name=\"state\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n                <property name=\"zipCode\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n              </properties>\r\n         \
+        \   </type>\r\n          </property>\r\n          <property name=\"phoneNumber\"\
+        >\r\n            <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n   \
+        \       </property>\r\n          <property name=\"ssn\">\r\n            <type\
+        \ xsi:type=\"pjson:string\" name=\"string\"/>\r\n          </property>\r\n\
+        \        </properties>\r\n      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\
+        \n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/customers/{customerId}/accounts\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:array\" name=\"array\"\
+        >\r\n        <items name=\"items\">\r\n          <item name=\"item\" maxItems=\"\
+        -1\">\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n\
+        \              <properties name=\"properties\">\r\n                <property\
+        \ name=\"id\">\r\n                  <type xsi:type=\"pjson:integer\" name=\"\
+        int32\"/>\r\n                </property>\r\n                <property name=\"\
+        customerId\">\r\n                  <type xsi:type=\"pjson:integer\" name=\"\
+        int32\"/>\r\n                </property>\r\n                <property name=\"\
+        type\">\r\n                  <type xsi:type=\"pjson:enum\" name=\"enum\">\r\
+        \n                    <values name=\"&quot;CHECKING&quot;\"/>\r\n        \
+        \            <values name=\"&quot;SAVINGS&quot;\"/>\r\n                  \
+        \  <values name=\"&quot;LOAN&quot;\"/>\r\n                  </type>\r\n  \
+        \              </property>\r\n                <property name=\"amount\">\r\
+        \n                  <type xsi:type=\"pjson:number\" name=\"number\"/>\r\n\
+        \                </property>\r\n              </properties>\r\n          \
+        \  </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\n \
+        \   </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/customers/{customerId}/buyPosition\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:array\" name=\"array\"\
+        >\r\n        <items name=\"items\">\r\n          <item name=\"item\" maxItems=\"\
+        -1\">\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n\
+        \              <properties name=\"properties\">\r\n                <property\
+        \ name=\"positionId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"customerId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"name\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n                <property name=\"\
+        symbol\">\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n                </property>\r\n                <property name=\"shares\"\
+        >\r\n                  <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\
+        \n                </property>\r\n                <property name=\"purchasePrice\"\
+        >\r\n                  <type xsi:type=\"pjson:number\" name=\"number\"/>\r\
+        \n                </property>\r\n              </properties>\r\n         \
+        \   </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\n\
+        \    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/customers/{customerId}/positions\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:array\" name=\"array\"\
+        >\r\n        <items name=\"items\">\r\n          <item name=\"item\" maxItems=\"\
+        -1\">\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n\
+        \              <properties name=\"properties\">\r\n                <property\
+        \ name=\"positionId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"customerId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"name\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n                <property name=\"\
+        symbol\">\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n                </property>\r\n                <property name=\"shares\"\
+        >\r\n                  <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\
+        \n                </property>\r\n                <property name=\"purchasePrice\"\
+        >\r\n                  <type xsi:type=\"pjson:number\" name=\"number\"/>\r\
+        \n                </property>\r\n              </properties>\r\n         \
+        \   </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\n\
+        \    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/customers/{customerId}/sellPosition\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:array\" name=\"array\"\
+        >\r\n        <items name=\"items\">\r\n          <item name=\"item\" maxItems=\"\
+        -1\">\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n\
+        \              <properties name=\"properties\">\r\n                <property\
+        \ name=\"positionId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"customerId\">\r\n                  <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n                </property>\r\n                <property\
+        \ name=\"name\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n                </property>\r\n                <property name=\"\
+        symbol\">\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n                </property>\r\n                <property name=\"shares\"\
+        >\r\n                  <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\
+        \n                </property>\r\n                <property name=\"purchasePrice\"\
+        >\r\n                  <type xsi:type=\"pjson:number\" name=\"number\"/>\r\
+        \n                </property>\r\n              </properties>\r\n         \
+        \   </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\n\
+        \    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/deposit\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n    </item>\r\
+        \n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/initializeDB\"/>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/login/{username}/{password}\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"id\">\r\n           \
+        \ <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"firstName\">\r\n            <type xsi:type=\"\
+        pjson:string\" name=\"string\"/>\r\n          </property>\r\n          <property\
+        \ name=\"lastName\">\r\n            <type xsi:type=\"pjson:string\" name=\"\
+        string\"/>\r\n          </property>\r\n          <property name=\"address\"\
+        >\r\n            <type xsi:type=\"pjson:object\" name=\"object\">\r\n    \
+        \          <properties name=\"properties\">\r\n                <property name=\"\
+        street\">\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n                </property>\r\n                <property name=\"city\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n                <property name=\"state\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n                <property name=\"zipCode\"\
+        >\r\n                  <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n                </property>\r\n              </properties>\r\n         \
+        \   </type>\r\n          </property>\r\n          <property name=\"phoneNumber\"\
+        >\r\n            <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n   \
+        \       </property>\r\n          <property name=\"ssn\">\r\n            <type\
+        \ xsi:type=\"pjson:string\" name=\"string\"/>\r\n          </property>\r\n\
+        \        </properties>\r\n      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\
+        \n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/positions/{positionId}\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"positionId\">\r\n   \
+        \         <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"customerId\">\r\n            <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n          </property>\r\n          <property\
+        \ name=\"name\">\r\n            <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n          </property>\r\n          <property name=\"symbol\">\r\n  \
+        \          <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n         \
+        \ </property>\r\n          <property name=\"shares\">\r\n            <type\
+        \ xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\n\
+        \          <property name=\"purchasePrice\">\r\n            <type xsi:type=\"\
+        pjson:number\" name=\"number\"/>\r\n          </property>\r\n        </properties>\r\
+        \n      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/positions/{positionId}/{startDate}/{endDate}\">\r\n  <group name=\"\
+        JSON payload (application/json)\">\r\n    <item xsi:type=\"pjson:property\"\
+        \ name=\"root\" required=\"true\">\r\n      <type xsi:type=\"pjson:array\"\
+        \ name=\"array\">\r\n        <items name=\"items\">\r\n          <item name=\"\
+        item\" maxItems=\"-1\">\r\n            <type xsi:type=\"pjson:object\" name=\"\
+        object\">\r\n              <properties name=\"properties\">\r\n          \
+        \      <property name=\"symbol\">\r\n                  <type xsi:type=\"pjson:string\"\
+        \ name=\"string\"/>\r\n                </property>\r\n                <property\
+        \ name=\"date\">\r\n                  <type xsi:type=\"pjson:string\" name=\"\
+        date-time\"/>\r\n                </property>\r\n                <property\
+        \ name=\"closingPrice\">\r\n                  <type xsi:type=\"pjson:number\"\
+        \ name=\"number\"/>\r\n                </property>\r\n              </properties>\r\
+        \n            </type>\r\n          </item>\r\n        </items>\r\n      </type>\r\
+        \n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/requestLoan\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:object\" name=\"object\">\r\n        <properties\
+        \ name=\"properties\">\r\n          <property name=\"responseDate\">\r\n \
+        \           <type xsi:type=\"pjson:string\" name=\"date-time\"/>\r\n     \
+        \     </property>\r\n          <property name=\"loanProviderName\" required=\"\
+        true\">\r\n            <type xsi:type=\"pjson:string\" name=\"string\"/>\r\
+        \n          </property>\r\n          <property name=\"approved\">\r\n    \
+        \        <type xsi:type=\"pjson:boolean\" name=\"boolean\"/>\r\n         \
+        \ </property>\r\n          <property name=\"message\">\r\n            <type\
+        \ xsi:type=\"pjson:string\" name=\"string\"/>\r\n          </property>\r\n\
+        \          <property name=\"accountId\">\r\n            <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n          </property>\r\n        </properties>\r\
+        \n      </type>\r\n    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/setParameter/{name}/{value}\"/>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/shutdownJmsListener\"/>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/startupJmsListener\"/>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/transactions/{transactionId}\">\r\n  <group name=\"JSON payload\
+        \ (application/json)\">\r\n    <item xsi:type=\"pjson:property\" name=\"root\"\
+        \ required=\"true\">\r\n      <type xsi:type=\"pjson:object\" name=\"object\"\
+        >\r\n        <properties name=\"properties\">\r\n          <property name=\"\
+        id\">\r\n            <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n\
+        \          </property>\r\n          <property name=\"accountId\">\r\n    \
+        \        <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n          </property>\r\
+        \n          <property name=\"type\">\r\n            <type xsi:type=\"pjson:enum\"\
+        \ name=\"enum\">\r\n              <values name=\"&quot;Credit&quot;\"/>\r\n\
+        \              <values name=\"&quot;Debit&quot;\"/>\r\n            </type>\r\
+        \n          </property>\r\n          <property name=\"date\">\r\n        \
+        \    <type xsi:type=\"pjson:string\" name=\"date-time\"/>\r\n          </property>\r\
+        \n          <property name=\"amount\">\r\n            <type xsi:type=\"pjson:number\"\
+        \ name=\"number\"/>\r\n          </property>\r\n          <property name=\"\
+        description\">\r\n            <type xsi:type=\"pjson:string\" name=\"string\"\
+        />\r\n          </property>\r\n        </properties>\r\n      </type>\r\n\
+        \    </item>\r\n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/transfer\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n    </item>\r\
+        \n  </group>\r\n</rest:rest>\r\n"
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<rest:rest xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\" xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\"\
+        \ name=\"/withdraw\">\r\n  <group name=\"JSON payload (application/json)\"\
+        >\r\n    <item xsi:type=\"pjson:property\" name=\"root\" required=\"true\"\
+        >\r\n      <type xsi:type=\"pjson:string\" name=\"string\"/>\r\n    </item>\r\
+        \n  </group>\r\n</rest:rest>\r\n"
+      operationMatchModel: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<xmi:XMI\
+        \ xmi:version=\"2.0\" xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:compare=\"\
+        http://www.eclipse.org/emf/compare\" xmlns:prestop=\"urn:parasoft:datamodel:restoperation:1.0\"\
+        >\r\n  <compare:Comparison>\r\n    <matches left=\"/1\" right=\"/2\">\r\n\
+        \      <submatches left=\"/1/@operation.0\" right=\"/2/@operation.0\"/>\r\n\
+        \      <submatches right=\"/2/@operation.1\"/>\r\n      <submatches right=\"\
+        /2/@operation.2\"/>\r\n      <submatches right=\"/2/@operation.3\"/>\r\n \
+        \     <submatches right=\"/2/@operation.4\"/>\r\n      <submatches right=\"\
+        /2/@operation.5\"/>\r\n      <submatches right=\"/2/@operation.6\"/>\r\n \
+        \     <submatches right=\"/2/@operation.7\"/>\r\n      <submatches right=\"\
+        /2/@operation.8\"/>\r\n      <submatches right=\"/2/@operation.9\"/>\r\n \
+        \     <submatches right=\"/2/@operation.10\"/>\r\n      <submatches right=\"\
+        /2/@operation.11\"/>\r\n      <submatches right=\"/2/@operation.12\"/>\r\n\
+        \      <submatches right=\"/2/@operation.13\"/>\r\n      <submatches right=\"\
+        /2/@operation.14\"/>\r\n      <submatches right=\"/2/@operation.15\"/>\r\n\
+        \      <submatches right=\"/2/@operation.16\"/>\r\n      <submatches right=\"\
+        /2/@operation.17\"/>\r\n      <submatches right=\"/2/@operation.18\"/>\r\n\
+        \      <submatches right=\"/2/@operation.19\"/>\r\n      <submatches right=\"\
+        /2/@operation.20\"/>\r\n      <submatches right=\"/2/@operation.21\"/>\r\n\
+        \      <submatches right=\"/2/@operation.22\"/>\r\n      <submatches right=\"\
+        /2/@operation.23\"/>\r\n      <submatches right=\"/2/@operation.24\"/>\r\n\
+        \      <submatches right=\"/2/@operation.25\"/>\r\n      <submatches right=\"\
+        /2/@operation.26\"/>\r\n    </matches>\r\n  </compare:Comparison>\r\n  <prestop:service>\r\
+        \n    <operation name=\"/accounts/{accountId} (GET) - 200\" resource=\"/accounts/{accountId}\"\
+        \ method=\"GET\"/>\r\n  </prestop:service>\r\n  <prestop:service>\r\n    <operation\
+        \ name=\"/accounts/{accountId} (GET) - 200\" resource=\"/accounts/{accountId}\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/accounts/{accountId}/transactions\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions\" method=\"\
+        GET\"/>\r\n    <operation name=\"/accounts/{accountId}/transactions/amount/{amount}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/amount/{amount}\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/fromDate/{fromDate}/toDate/{toDate}\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/accounts/{accountId}/transactions/month/{month}/type/{type}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/month/{month}/type/{type}\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/accounts/{accountId}/transactions/onDate/{onDate}\
+        \ (GET) - 200\" resource=\"/accounts/{accountId}/transactions/onDate/{onDate}\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/billpay (POST) - 200\" resource=\"\
+        /billpay\" method=\"POST\"/>\r\n    <operation name=\"/cleanDB (POST) - 200\"\
+        \ resource=\"/cleanDB\" method=\"POST\"/>\r\n    <operation name=\"/createAccount\
+        \ (POST) - 200\" resource=\"/createAccount\" method=\"POST\"/>\r\n    <operation\
+        \ name=\"/customers/update/{customerId} (POST) - 200\" resource=\"/customers/update/{customerId}\"\
+        \ method=\"POST\"/>\r\n    <operation name=\"/customers/{customerId} (GET)\
+        \ - 200\" resource=\"/customers/{customerId}\" method=\"GET\"/>\r\n    <operation\
+        \ name=\"/customers/{customerId}/accounts (GET) - 200\" resource=\"/customers/{customerId}/accounts\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/customers/{customerId}/buyPosition\
+        \ (POST) - 200\" resource=\"/customers/{customerId}/buyPosition\" method=\"\
+        POST\"/>\r\n    <operation name=\"/customers/{customerId}/positions (GET)\
+        \ - 200\" resource=\"/customers/{customerId}/positions\" method=\"GET\"/>\r\
+        \n    <operation name=\"/customers/{customerId}/sellPosition (POST) - 200\"\
+        \ resource=\"/customers/{customerId}/sellPosition\" method=\"POST\"/>\r\n\
+        \    <operation name=\"/deposit (POST) - 200\" resource=\"/deposit\" method=\"\
+        POST\"/>\r\n    <operation name=\"/initializeDB (POST) - 200\" resource=\"\
+        /initializeDB\" method=\"POST\"/>\r\n    <operation name=\"/login/{username}/{password}\
+        \ (GET) - 200\" resource=\"/login/{username}/{password}\" method=\"GET\"/>\r\
+        \n    <operation name=\"/positions/{positionId} (GET) - 200\" resource=\"\
+        /positions/{positionId}\" method=\"GET\"/>\r\n    <operation name=\"/positions/{positionId}/{startDate}/{endDate}\
+        \ (GET) - 200\" resource=\"/positions/{positionId}/{startDate}/{endDate}\"\
+        \ method=\"GET\"/>\r\n    <operation name=\"/requestLoan (POST) - 200\" resource=\"\
+        /requestLoan\" method=\"POST\"/>\r\n    <operation name=\"/setParameter/{name}/{value}\
+        \ (POST) - 200\" resource=\"/setParameter/{name}/{value}\" method=\"POST\"\
+        />\r\n    <operation name=\"/shutdownJmsListener (POST) - 200\" resource=\"\
+        /shutdownJmsListener\" method=\"POST\"/>\r\n    <operation name=\"/startupJmsListener\
+        \ (POST) - 200\" resource=\"/startupJmsListener\" method=\"POST\"/>\r\n  \
+        \  <operation name=\"/transactions/{transactionId} (GET) - 200\" resource=\"\
+        /transactions/{transactionId}\" method=\"GET\"/>\r\n    <operation name=\"\
+        /transfer (POST) - 200\" resource=\"/transfer\" method=\"POST\"/>\r\n    <operation\
+        \ name=\"/withdraw (POST) - 200\" resource=\"/withdraw\" method=\"POST\"/>\r\
+        \n  </prestop:service>\r\n</xmi:XMI>\r\n"
+      schemaMatchModels:
+      - "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<xmi:XMI xmi:version=\"2.0\"\
+        \ xmlns:xmi=\"http://www.omg.org/XMI\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\
+        \ xmlns:compare=\"http://www.eclipse.org/emf/compare\" xmlns:pjson=\"urn:parasoft:datamodel:jsonshema:1.0\"\
+        \ xmlns:rest=\"urn:parasoft:datamodel:rest:1.0\">\r\n  <compare:Comparison>\r\
+        \n    <matches left=\"/1\" right=\"/2\">\r\n      <submatches left=\"/1/@group.0\"\
+        \ right=\"/2/@group.0\">\r\n        <submatches left=\"/1/@group.0/@item.0\"\
+        \ right=\"/2/@group.0/@item.0\">\r\n          <submatches left=\"/1/@group.0/@item.0/@type\"\
+        \ right=\"/2/@group.0/@item.0/@type\">\r\n            <submatches left=\"\
+        /1/@group.0/@item.0/@type/@properties\" right=\"/2/@group.0/@item.0/@type/@properties\"\
+        >\r\n              <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.2\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.2\">\r\n       \
+        \         <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.2/@type\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.2/@type\">\r\n \
+        \                 <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.2/@type/@values.0\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.2/@type/@values.0\"\
+        />\r\n                  <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.2/@type/@values.1\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.2/@type/@values.1\"\
+        />\r\n                  <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.2/@type/@values.2\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.2/@type/@values.2\"\
+        />\r\n                </submatches>\r\n              </submatches>\r\n   \
+        \           <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.3\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.3\">\r\n       \
+        \         <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.3/@type\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.3/@type\"/>\r\n\
+        \              </submatches>\r\n              <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.1\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.1\">\r\n       \
+        \         <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.1/@type\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.1/@type\"/>\r\n\
+        \              </submatches>\r\n              <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.0\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.0\">\r\n       \
+        \         <submatches left=\"/1/@group.0/@item.0/@type/@properties/@property.0/@type\"\
+        \ right=\"/2/@group.0/@item.0/@type/@properties/@property.0/@type\"/>\r\n\
+        \              </submatches>\r\n            </submatches>\r\n          </submatches>\r\
+        \n        </submatches>\r\n      </submatches>\r\n    </matches>\r\n  </compare:Comparison>\r\
+        \n  <rest:rest name=\"/accounts/{accountId}\">\r\n    <group name=\"JSON payload\
+        \ (application/json)\">\r\n      <item xsi:type=\"pjson:property\" name=\"\
+        root\" required=\"true\">\r\n        <type xsi:type=\"pjson:object\" name=\"\
+        object\">\r\n          <properties name=\"properties\">\r\n            <property\
+        \ name=\"id\">\r\n              <type xsi:type=\"pjson:integer\" name=\"int32\"\
+        />\r\n            </property>\r\n            <property name=\"customerId\"\
+        >\r\n              <type xsi:type=\"pjson:integer\" name=\"int32\"/>\r\n \
+        \           </property>\r\n            <property name=\"type\">\r\n      \
+        \        <type xsi:type=\"pjson:enum\" name=\"enum\">\r\n                <values\
+        \ name=\"&quot;CHECKING&quot;\"/>\r\n                <values name=\"&quot;SAVINGS&quot;\"\
+        />\r\n                <values name=\"&quot;LOAN&quot;\"/>\r\n            \
+        \  </type>\r\n            </property>\r\n            <property name=\"balance\"\
+        >\r\n              <type xsi:type=\"pjson:number\" name=\"number\"/>\r\n \
+        \           </property>\r\n          </properties>\r\n        </type>\r\n\
+        \      </item>\r\n    </group>\r\n  </rest:rest>\r\n  <rest:rest name=\"/accounts/{accountId}\"\
+        >\r\n    <group name=\"JSON payload (application/json)\">\r\n      <item xsi:type=\"\
+        pjson:property\" name=\"root\" required=\"true\">\r\n        <type xsi:type=\"\
+        pjson:object\" name=\"object\">\r\n          <properties name=\"properties\"\
+        >\r\n            <property name=\"id\">\r\n              <type xsi:type=\"\
+        pjson:integer\" name=\"int32\"/>\r\n            </property>\r\n          \
+        \  <property name=\"customerId\">\r\n              <type xsi:type=\"pjson:integer\"\
+        \ name=\"int32\"/>\r\n            </property>\r\n            <property name=\"\
+        type\">\r\n              <type xsi:type=\"pjson:enum\" name=\"enum\">\r\n\
+        \                <values name=\"&quot;CHECKING&quot;\"/>\r\n             \
+        \   <values name=\"&quot;SAVINGS&quot;\"/>\r\n                <values name=\"\
+        &quot;LOAN&quot;\"/>\r\n              </type>\r\n            </property>\r\
+        \n            <property name=\"amount\">\r\n              <type xsi:type=\"\
+        pjson:number\" name=\"number\"/>\r\n            </property>\r\n          </properties>\r\
+        \n        </type>\r\n      </item>\r\n    </group>\r\n  </rest:rest>\r\n</xmi:XMI>\r\
+        \n"
+      dataManagers:
+      - true
+      - $type: TransformationDataManager
+        dataMap:
+          name: addedElementDataMap
+        properties:
+          $type: ComparisonProperties
+          leftProperties:
+            $type: ObjectSetProperties
+          rightProperties:
+            $type: ObjectSetProperties
+          matchProperties:
+            $type: ObjectSetProperties
+      comparisonUser:
+        $type: ComparisonProperties
+        leftProperties:
+          $type: ObjectSetProperties
+        rightProperties:
+          $type: ObjectSetProperties
+        matchProperties:
+          $type: ObjectSetProperties

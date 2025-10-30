@@ -1,0 +1,75 @@
+2025-10-30T11:38:17.518+0100 I CONTROL  [initandlisten] MongoDB starting : pid=39808 port=9100 dbpath=C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\repositories 64-bit host=alchemist
+2025-10-30T11:38:17.518+0100 I CONTROL  [initandlisten] targetMinOS: Windows 7/Windows Server 2008 R2
+2025-10-30T11:38:17.519+0100 I CONTROL  [initandlisten] db version v3.6.8
+2025-10-30T11:38:17.519+0100 I CONTROL  [initandlisten] git version: 6bc9ed599c3fa164703346a22bad17e33fa913e4
+2025-10-30T11:38:17.519+0100 I CONTROL  [initandlisten] OpenSSL version: OpenSSL 1.0.2o-fips  27 Mar 2018
+2025-10-30T11:38:17.519+0100 I CONTROL  [initandlisten] allocator: tcmalloc
+2025-10-30T11:38:17.519+0100 I CONTROL  [initandlisten] modules: none
+2025-10-30T11:38:17.520+0100 I CONTROL  [initandlisten] build environment:
+2025-10-30T11:38:17.520+0100 I CONTROL  [initandlisten]     distmod: 2008plus-ssl
+2025-10-30T11:38:17.520+0100 I CONTROL  [initandlisten]     distarch: x86_64
+2025-10-30T11:38:17.520+0100 I CONTROL  [initandlisten]     target_arch: x86_64
+2025-10-30T11:38:17.520+0100 I CONTROL  [initandlisten] options: { net: { bindIpAll: true, ipv6: true, port: 9100 }, security: { authorization: "enabled" }, storage: { dbPath: "C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\repositories" }, systemLog: { destination: "file", path: "C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\logs\repo.log" } }
+2025-10-30T11:38:17.521+0100 I -        [initandlisten] Detected data files in C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\repositories created by the 'wiredTiger' storage engine, so setting the active storage engine to 'wiredTiger'.
+2025-10-30T11:38:17.522+0100 I STORAGE  [initandlisten] wiredtiger_open config: create,cache_size=15714M,session_max=20000,eviction=(threads_min=4,threads_max=4),config_base=false,statistics=(fast),cache_cursors=false,compatibility=(release="3.0",require_max="3.0"),log=(enabled=true,archive=true,path=journal,compressor=snappy),file_manager=(close_idle_time=100000),statistics_log=(wait=0),verbose=(recovery_progress),
+2025-10-30T11:38:17.640+0100 I STORAGE  [initandlisten] WiredTiger message [1761820697:640466][39808:140707630753616], txn-recover: Main recovery loop: starting at 13/18944
+2025-10-30T11:38:17.735+0100 I STORAGE  [initandlisten] WiredTiger message [1761820697:734767][39808:140707630753616], txn-recover: Recovering log 13 through 14
+2025-10-30T11:38:17.793+0100 I STORAGE  [initandlisten] WiredTiger message [1761820697:792942][39808:140707630753616], txn-recover: Recovering log 14 through 14
+2025-10-30T11:38:17.840+0100 I STORAGE  [initandlisten] WiredTiger message [1761820697:840002][39808:140707630753616], txn-recover: Set global recovery timestamp: 0
+2025-10-30T11:38:18.231+0100 W FTDC     [initandlisten] Failed to initialize Performance Counters for FTDC: WindowsPdhError: PdhExpandCounterPathW failed with 'The specified object was not found on the computer.' for counter '\Memory\Available Bytes'
+2025-10-30T11:38:18.231+0100 I FTDC     [initandlisten] Initializing full-time diagnostic data capture with directory 'C:/home/workspaces/SOAVirt/2025.2/EsurePoC/.metadata/EmbeddedDataRepository/repositories/diagnostic.data'
+2025-10-30T11:38:18.232+0100 I NETWORK  [initandlisten] waiting for connections on port 9100
+2025-10-30T11:38:18.564+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:59692 #1 (1 connection now open)
+2025-10-30T11:38:18.576+0100 I NETWORK  [conn1] received client metadata from 127.0.0.1:59692 conn1: { application: { name: "MongoDB Shell" }, driver: { name: "MongoDB Internal Client", version: "3.6.8" }, os: { type: "Windows", name: "Microsoft Windows 10", architecture: "x86_64", version: "10.0 (build 22631)" } }
+2025-10-30T11:38:18.577+0100 I ACCESS   [conn1] Unauthorized: not authorized on admin to execute command { createUser: "parasoft_embedded_repo", pwd: "xxx", roles: [ { role: "root", db: "admin" } ], digestPassword: false, writeConcern: { w: "majority", wtimeout: 600000.0 }, $db: "admin" }
+2025-10-30T11:38:18.580+0100 I NETWORK  [conn1] end connection 127.0.0.1:59692 (0 connections now open)
+2025-10-30T16:03:43.133+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63051 #2 (1 connection now open)
+2025-10-30T16:03:43.134+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63052 #3 (2 connections now open)
+2025-10-30T16:03:43.139+0100 I NETWORK  [conn2] received client metadata from 127.0.0.1:63051 conn2: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.139+0100 I NETWORK  [conn3] received client metadata from 127.0.0.1:63052 conn3: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.162+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63053 #4 (3 connections now open)
+2025-10-30T16:03:43.164+0100 I NETWORK  [conn4] received client metadata from 127.0.0.1:63053 conn4: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.177+0100 I ACCESS   [conn4] Successfully authenticated as principal parasoft_embedded_repo on admin
+2025-10-30T16:03:43.189+0100 I NETWORK  [conn4] end connection 127.0.0.1:63053 (2 connections now open)
+2025-10-30T16:03:43.189+0100 I NETWORK  [conn2] end connection 127.0.0.1:63051 (1 connection now open)
+2025-10-30T16:03:43.190+0100 I NETWORK  [conn3] end connection 127.0.0.1:63052 (0 connections now open)
+2025-10-30T16:03:43.193+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63054 #5 (1 connection now open)
+2025-10-30T16:03:43.193+0100 I NETWORK  [conn5] received client metadata from 127.0.0.1:63054 conn5: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.194+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63055 #6 (2 connections now open)
+2025-10-30T16:03:43.194+0100 I NETWORK  [conn6] received client metadata from 127.0.0.1:63055 conn6: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.197+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63056 #7 (3 connections now open)
+2025-10-30T16:03:43.198+0100 I NETWORK  [conn7] received client metadata from 127.0.0.1:63056 conn7: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.203+0100 I ACCESS   [conn7] Successfully authenticated as principal parasoft_embedded_repo on admin
+2025-10-30T16:03:43.207+0100 I NETWORK  [conn7] end connection 127.0.0.1:63056 (2 connections now open)
+2025-10-30T16:03:43.208+0100 I NETWORK  [conn5] end connection 127.0.0.1:63054 (1 connection now open)
+2025-10-30T16:03:43.208+0100 I NETWORK  [conn6] end connection 127.0.0.1:63055 (0 connections now open)
+2025-10-30T16:03:43.626+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63057 #8 (1 connection now open)
+2025-10-30T16:03:43.626+0100 I NETWORK  [conn8] received client metadata from 127.0.0.1:63057 conn8: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.628+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63060 #9 (2 connections now open)
+2025-10-30T16:03:43.629+0100 I NETWORK  [conn9] received client metadata from 127.0.0.1:63060 conn9: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.629+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:63061 #10 (3 connections now open)
+2025-10-30T16:03:43.629+0100 I NETWORK  [conn10] received client metadata from 127.0.0.1:63061 conn10: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T16:03:43.635+0100 I ACCESS   [conn10] Successfully authenticated as principal parasoft_embedded_repo on admin
+2025-10-30T16:03:43.638+0100 I NETWORK  [conn10] end connection 127.0.0.1:63061 (2 connections now open)
+2025-10-30T16:03:43.638+0100 I NETWORK  [conn8] end connection 127.0.0.1:63057 (1 connection now open)
+2025-10-30T16:03:43.638+0100 I NETWORK  [conn9] end connection 127.0.0.1:63060 (0 connections now open)
+2025-10-30T22:44:11.320+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:51553 #11 (1 connection now open)
+2025-10-30T22:44:11.322+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:51554 #12 (2 connections now open)
+2025-10-30T22:44:11.322+0100 I NETWORK  [conn11] received client metadata from 127.0.0.1:51553 conn11: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T22:44:11.322+0100 I NETWORK  [conn12] received client metadata from 127.0.0.1:51554 conn12: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T22:44:11.326+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:51555 #13 (3 connections now open)
+2025-10-30T22:44:11.327+0100 I NETWORK  [conn13] received client metadata from 127.0.0.1:51555 conn13: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T22:44:11.334+0100 I ACCESS   [conn13] Successfully authenticated as principal parasoft_embedded_repo on admin
+2025-10-30T22:44:11.336+0100 I NETWORK  [conn13] end connection 127.0.0.1:51555 (2 connections now open)
+2025-10-30T22:44:11.336+0100 I NETWORK  [conn11] end connection 127.0.0.1:51553 (1 connection now open)
+2025-10-30T22:44:11.336+0100 I NETWORK  [conn12] end connection 127.0.0.1:51554 (0 connections now open)
+2025-10-30T22:45:15.406+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:59674 #14 (1 connection now open)
+2025-10-30T22:45:15.407+0100 I NETWORK  [conn14] received client metadata from 127.0.0.1:59674 conn14: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T22:45:15.408+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:59675 #15 (2 connections now open)
+2025-10-30T22:45:15.408+0100 I NETWORK  [conn15] received client metadata from 127.0.0.1:59675 conn15: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T22:45:15.410+0100 I NETWORK  [listener] connection accepted from 127.0.0.1:59676 #16 (3 connections now open)
+2025-10-30T22:45:15.411+0100 I NETWORK  [conn16] received client metadata from 127.0.0.1:59676 conn16: { driver: { name: "mongo-java-driver|sync", version: "4.7.2" }, os: { type: "Windows", name: "Windows 11", architecture: "amd64", version: "10.0" }, platform: "Java/Azul Systems, Inc./21.0.8+9-LTS" }
+2025-10-30T22:45:15.418+0100 I ACCESS   [conn16] Successfully authenticated as principal parasoft_embedded_repo on admin
+2025-10-30T22:45:15.419+0100 I NETWORK  [conn16] end connection 127.0.0.1:59676 (2 connections now open)
+2025-10-30T22:45:15.420+0100 I NETWORK  [conn14] end connection 127.0.0.1:59674 (1 connection now open)
+2025-10-30T22:45:15.420+0100 I NETWORK  [conn15] end connection 127.0.0.1:59675 (0 connections now open)

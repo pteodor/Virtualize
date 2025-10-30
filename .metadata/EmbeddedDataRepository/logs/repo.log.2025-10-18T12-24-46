@@ -1,0 +1,36 @@
+2025-10-18T09:22:44.553+0200 I CONTROL  [initandlisten] MongoDB starting : pid=5524 port=9100 dbpath=C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\repositories 64-bit host=alchemist
+2025-10-18T09:22:44.553+0200 I CONTROL  [initandlisten] targetMinOS: Windows 7/Windows Server 2008 R2
+2025-10-18T09:22:44.553+0200 I CONTROL  [initandlisten] db version v3.6.8
+2025-10-18T09:22:44.553+0200 I CONTROL  [initandlisten] git version: 6bc9ed599c3fa164703346a22bad17e33fa913e4
+2025-10-18T09:22:44.553+0200 I CONTROL  [initandlisten] OpenSSL version: OpenSSL 1.0.2o-fips  27 Mar 2018
+2025-10-18T09:22:44.554+0200 I CONTROL  [initandlisten] allocator: tcmalloc
+2025-10-18T09:22:44.554+0200 I CONTROL  [initandlisten] modules: none
+2025-10-18T09:22:44.555+0200 I CONTROL  [initandlisten] build environment:
+2025-10-18T09:22:44.555+0200 I CONTROL  [initandlisten]     distmod: 2008plus-ssl
+2025-10-18T09:22:44.555+0200 I CONTROL  [initandlisten]     distarch: x86_64
+2025-10-18T09:22:44.555+0200 I CONTROL  [initandlisten]     target_arch: x86_64
+2025-10-18T09:22:44.555+0200 I CONTROL  [initandlisten] options: { net: { bindIpAll: true, ipv6: true, port: 9100 }, security: { authorization: "enabled" }, storage: { dbPath: "C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\repositories" }, systemLog: { destination: "file", path: "C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\logs\repo.log" } }
+2025-10-18T09:22:44.556+0200 I -        [initandlisten] Detected data files in C:\home\workspaces\SOAVirt\2025.2\EsurePoC\.metadata\EmbeddedDataRepository\repositories created by the 'wiredTiger' storage engine, so setting the active storage engine to 'wiredTiger'.
+2025-10-18T09:22:44.556+0200 I STORAGE  [initandlisten] wiredtiger_open config: create,cache_size=15714M,session_max=20000,eviction=(threads_min=4,threads_max=4),config_base=false,statistics=(fast),cache_cursors=false,compatibility=(release="3.0",require_max="3.0"),log=(enabled=true,archive=true,path=journal,compressor=snappy),file_manager=(close_idle_time=100000),statistics_log=(wait=0),verbose=(recovery_progress),
+2025-10-18T09:22:44.684+0200 I STORAGE  [initandlisten] WiredTiger message [1760772164:683844][5524:140730543581008], txn-recover: Main recovery loop: starting at 2/4480
+2025-10-18T09:22:44.684+0200 I STORAGE  [initandlisten] WiredTiger message [1760772164:683844][5524:140730543581008], txn-recover: Recovering log 2 through 3
+2025-10-18T09:22:44.749+0200 I STORAGE  [initandlisten] WiredTiger message [1760772164:749394][5524:140730543581008], txn-recover: Recovering log 3 through 3
+2025-10-18T09:22:44.808+0200 I STORAGE  [initandlisten] WiredTiger message [1760772164:807229][5524:140730543581008], txn-recover: Set global recovery timestamp: 0
+2025-10-18T09:22:45.395+0200 W FTDC     [initandlisten] Failed to initialize Performance Counters for FTDC: WindowsPdhError: PdhExpandCounterPathW failed with 'The specified object was not found on the computer.' for counter '\Memory\Available Bytes'
+2025-10-18T09:22:45.395+0200 I FTDC     [initandlisten] Initializing full-time diagnostic data capture with directory 'C:/home/workspaces/SOAVirt/2025.2/EsurePoC/.metadata/EmbeddedDataRepository/repositories/diagnostic.data'
+2025-10-18T09:22:45.397+0200 I NETWORK  [initandlisten] waiting for connections on port 9100
+2025-10-18T09:22:45.587+0200 I NETWORK  [listener] connection accepted from 127.0.0.1:55576 #1 (1 connection now open)
+2025-10-18T09:22:45.589+0200 I NETWORK  [conn1] received client metadata from 127.0.0.1:55576 conn1: { application: { name: "MongoDB Shell" }, driver: { name: "MongoDB Internal Client", version: "3.6.8" }, os: { type: "Windows", name: "Microsoft Windows 10", architecture: "x86_64", version: "10.0 (build 22631)" } }
+2025-10-18T09:22:45.590+0200 I ACCESS   [conn1] Unauthorized: not authorized on admin to execute command { createUser: "parasoft_embedded_repo", pwd: "xxx", roles: [ { role: "root", db: "admin" } ], digestPassword: false, writeConcern: { w: "majority", wtimeout: 600000.0 }, $db: "admin" }
+2025-10-18T09:22:45.592+0200 I NETWORK  [conn1] end connection 127.0.0.1:55576 (0 connections now open)
+2025-10-18T09:22:46.010+0200 I FTDC     [ftdc] Unclean full-time diagnostic data capture shutdown detected, found interim file, some metrics may have been lost. OK
+2025-10-18T14:19:38.815+0200 I NETWORK  [listener] connection accepted from 127.0.0.1:55001 #2 (1 connection now open)
+2025-10-18T14:19:38.816+0200 I NETWORK  [conn2] received client metadata from 127.0.0.1:55001 conn2: { application: { name: "MongoDB Shell" }, driver: { name: "MongoDB Internal Client", version: "3.6.8" }, os: { type: "Windows", name: "Microsoft Windows 10", architecture: "x86_64", version: "10.0 (build 22631)" } }
+2025-10-18T14:19:38.837+0200 I ACCESS   [conn2] Successfully authenticated as principal parasoft_embedded_repo on admin
+2025-10-18T14:19:38.839+0200 I COMMAND  [conn2] terminating, shutdown command received
+2025-10-18T14:19:38.839+0200 I NETWORK  [conn2] shutdown: going to close listening sockets...
+2025-10-18T14:19:38.840+0200 I FTDC     [conn2] Shutting down full-time diagnostic data capture
+2025-10-18T14:19:38.842+0200 I STORAGE  [conn2] WiredTigerKVEngine shutting down
+2025-10-18T14:19:38.948+0200 I STORAGE  [conn2] shutdown: removing fs lock...
+2025-10-18T14:19:38.948+0200 I CONTROL  [conn2] now exiting
+2025-10-18T14:19:38.948+0200 I CONTROL  [conn2] shutting down with code:0
